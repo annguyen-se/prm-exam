@@ -1,8 +1,9 @@
-import React, { useState, useEffect, useMemo } from 'react';
-import confetti from 'canvas-confetti';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import {
+  ArrowLeft,
   ArrowRight,
   Bookmark,
+  Check,
   CheckCircle2,
   Eye,
   Layers,
@@ -47,11 +48,13 @@ export default function LearnLoopView({
   const [initialBatch, setInitialBatch] = useState([]);
   const [roundQueue, setRoundQueue] = useState([]);
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [selectedAns, setSelectedAns] = useState('');
-  const [isSubmitted, setIsSubmitted] = useState(false);
+  const [roundAnswers, setRoundAnswers] = useState({});
   const [roundWrongQuestions, setRoundWrongQuestions] = useState([]);
   const [roundCorrectCount, setRoundCorrectCount] = useState(0);
   const [totalMistakes, setTotalMistakes] = useState(0);
+  const [isAdvancing, setIsAdvancing] = useState(false);
+
+  const advanceTimerRef = useRef(null);
 
   const dedupedAll = useMemo(() => dedupeQuestions(allQuestions), [allQuestions]);
   const exams = useMemo(
@@ -64,6 +67,14 @@ export default function LearnLoopView({
       localStorage.setItem(learnedKey, JSON.stringify(completedIds));
     } catch {}
   }, [completedIds, learnedKey]);
+
+  useEffect(() => {
+    return () => {
+      if (advanceTimerRef.current) {
+        clearTimeout(advanceTimerRef.current);
+      }
+    };
+  }, []);
 
   const completedSet = useMemo(() => new Set(completedIds), [completedIds]);
 
@@ -92,6 +103,7 @@ export default function LearnLoopView({
     : 0;
 
   const startBatch = (customPool = null) => {
+    if (advanceTimerRef.current) clearTimeout(advanceTimerRef.current);
     const base = customPool || availablePool;
     if (!base || base.length === 0) {
       alert('Không có câu hỏi nào trong bộ lọc này.');
@@ -107,89 +119,134 @@ export default function LearnLoopView({
     setRoundQueue(batch);
     setRoundNumber(1);
     setCurrentIndex(0);
-    setSelectedAns('');
-    setIsSubmitted(false);
+    setRoundAnswers({});
     setRoundWrongQuestions([]);
     setRoundCorrectCount(0);
     setTotalMistakes(0);
+    setIsAdvancing(false);
     setPhase('studying');
   };
 
   const startWrongLoopRound = () => {
+    if (advanceTimerRef.current) clearTimeout(advanceTimerRef.current);
     const nextQueue = [...roundWrongQuestions];
     if (nextQueue.length === 0) return;
-    // Shuffle slightly so the user remembers the concept, not just position
     nextQueue.sort(() => 0.5 - Math.random());
     setRoundQueue(nextQueue);
     setRoundNumber((prev) => prev + 1);
     setCurrentIndex(0);
-    setSelectedAns('');
-    setIsSubmitted(false);
+    setRoundAnswers({});
     setRoundWrongQuestions([]);
     setRoundCorrectCount(0);
+    setIsAdvancing(false);
     setPhase('studying');
   };
 
   const currQ = roundQueue[currentIndex];
   const requiredLen = currQ ? Math.max(1, (currQ.correctAnswer || '').length) : 1;
+  const currentAnswerState = roundAnswers[currentIndex] || null;
+  const isSubmitted = Boolean(currentAnswerState?.isSubmitted);
+  const selectedAns = currentAnswerState?.selectedAns || '';
+  const isCurrentCorrect = Boolean(currentAnswerState?.isCorrect);
+
+  const finishOrNextRound = (currentWrongList) => {
+    if (currentWrongList.length === 0) {
+      const batchIds = initialBatch.map((q) => q.id);
+      setCompletedIds((prev) => Array.from(new Set([...prev, ...batchIds])));
+      setPhase('mastered');
+    } else {
+      setPhase('round_summary');
+    }
+  };
 
   const evaluateAnswer = (ansStr, question) => {
     const correct = isAnswerMatch(ansStr, question.correctAnswer);
-    setIsSubmitted(true);
+
+    setRoundAnswers((prev) => ({
+      ...prev,
+      [currentIndex]: {
+        selectedAns: ansStr,
+        isSubmitted: true,
+        isCorrect: correct,
+      },
+    }));
+
     if (correct) {
       setRoundCorrectCount((prev) => prev + 1);
+      // Khi chọn đúng: tự động chuyển sang câu tiếp theo ngay lập tức (không chờ nút, bỏ qua phần chúc mừng)
+      setIsAdvancing(true);
+      advanceTimerRef.current = setTimeout(() => {
+        setIsAdvancing(false);
+        if (currentIndex < roundQueue.length - 1) {
+          setCurrentIndex((prev) => prev + 1);
+        } else {
+          finishOrNextRound(roundWrongQuestions);
+        }
+      }, 160);
     } else {
       setTotalMistakes((prev) => prev + 1);
-      setRoundWrongQuestions((prev) =>
-        prev.some((item) => item.id === question.id) ? prev : [...prev, question]
-      );
+      const nextWrong = roundWrongQuestions.some((item) => item.id === question.id)
+        ? roundWrongQuestions
+        : [...roundWrongQuestions, question];
+      setRoundWrongQuestions(nextWrong);
     }
   };
 
   const handleSelectOption = (optKey) => {
-    if (!currQ || isSubmitted) return;
+    if (!currQ || isSubmitted || isAdvancing) return;
     if (requiredLen > 1) {
       const nextVal = selectedAns.includes(optKey)
         ? selectedAns.replace(optKey, '')
         : (selectedAns + optKey).split('').sort().join('');
-      setSelectedAns(nextVal);
       if (nextVal.length >= requiredLen) {
         evaluateAnswer(nextVal, currQ);
+      } else {
+        setRoundAnswers((prev) => ({
+          ...prev,
+          [currentIndex]: {
+            selectedAns: nextVal,
+            isSubmitted: false,
+            isCorrect: false,
+          },
+        }));
       }
     } else {
-      setSelectedAns(optKey);
       evaluateAnswer(optKey, currQ);
     }
   };
 
+  const handlePrev = () => {
+    if (currentIndex > 0 && !isAdvancing) {
+      if (advanceTimerRef.current) clearTimeout(advanceTimerRef.current);
+      setIsAdvancing(false);
+      setCurrentIndex((prev) => prev - 1);
+    }
+  };
+
   const handleNext = () => {
-    if (!isSubmitted) return;
+    if (!isSubmitted || isAdvancing) return;
     if (currentIndex < roundQueue.length - 1) {
       setCurrentIndex((prev) => prev + 1);
-      setSelectedAns('');
-      setIsSubmitted(false);
     } else {
-      // End of current round
-      if (roundWrongQuestions.length === 0) {
-        // Mastered the whole batch!
-        const batchIds = initialBatch.map((q) => q.id);
-        setCompletedIds((prev) => Array.from(new Set([...prev, ...batchIds])));
-        setPhase('mastered');
-        confetti({ particleCount: 100, spread: 70, origin: { y: 0.6 } });
-      } else {
-        setPhase('round_summary');
-      }
+      finishOrNextRound(roundWrongQuestions);
     }
   };
 
   const handleGiveUpQuestion = () => {
-    if (!currQ || isSubmitted) return;
-    setSelectedAns('');
-    setIsSubmitted(true);
+    if (!currQ || isSubmitted || isAdvancing) return;
+    setRoundAnswers((prev) => ({
+      ...prev,
+      [currentIndex]: {
+        selectedAns: '',
+        isSubmitted: true,
+        isCorrect: false,
+      },
+    }));
     setTotalMistakes((prev) => prev + 1);
-    setRoundWrongQuestions((prev) =>
-      prev.some((item) => item.id === currQ.id) ? prev : [...prev, currQ]
-    );
+    const nextWrong = roundWrongQuestions.some((item) => item.id === currQ.id)
+      ? roundWrongQuestions
+      : [...roundWrongQuestions, currQ];
+    setRoundWrongQuestions(nextWrong);
   };
 
   const handleResetProgress = () => {
@@ -198,11 +255,18 @@ export default function LearnLoopView({
     }
   };
 
-  // Keyboard shortcuts during studying
+  // Keyboard shortcuts
   useEffect(() => {
     if (phase !== 'studying' || !currQ) return;
     const onKeyDown = (e) => {
       if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
+
+      if (e.code === 'ArrowLeft') {
+        e.preventDefault();
+        handlePrev();
+        return;
+      }
+
       const upper = e.key.toUpperCase();
       const numMap = { 1: 'A', 2: 'B', 3: 'C', 4: 'D' };
       const mapped = numMap[e.key] || upper;
@@ -212,14 +276,15 @@ export default function LearnLoopView({
         handleSelectOption(mapped);
         return;
       }
-      if ((e.code === 'Space' || e.code === 'Enter') && isSubmitted) {
+
+      if ((e.code === 'Space' || e.code === 'Enter' || e.code === 'ArrowRight') && isSubmitted) {
         e.preventDefault();
         handleNext();
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [phase, currQ, isSubmitted, selectedAns, currentIndex, roundQueue, roundWrongQuestions]);
+  }, [phase, currQ, isSubmitted, isAdvancing, currentIndex, roundQueue, roundWrongQuestions]);
 
   // 1. SETUP VIEW
   if (phase === 'setup') {
@@ -240,7 +305,7 @@ export default function LearnLoopView({
               Học cuốn chiếu • {subject}
             </span>
             <span className="text-sm" style={{ color: 'var(--muted)' }}>
-              Chia nhỏ mục tiêu, làm sai tự động quay lại đến khi thuộc 100%
+              Đúng là tự động next • Sai tự động quay lại sau mỗi vòng
             </span>
           </div>
 
@@ -250,7 +315,7 @@ export default function LearnLoopView({
           >
             Học từng gói 10–30 câu.{' '}
             <span style={{ color: 'var(--muted)' }}>
-              Sai câu nào, vòng sau ôn lại ngay câu đó.
+              Đúng tự qua, sai tự lọc làm lại đến khi thuộc.
             </span>
           </h1>
         </div>
@@ -417,7 +482,7 @@ export default function LearnLoopView({
             style={{ borderColor: 'var(--line)' }}
           >
             <div className="text-xs sm:text-sm" style={{ color: 'var(--muted)' }}>
-              Sẵn sàng học <strong style={{ color: 'var(--ink)' }}>{actualBatchCount} câu</strong>. Hết vòng sẽ tự động lọc câu sai để học lại cho đến khi sạch lỗi.
+              Sẵn sàng học <strong style={{ color: 'var(--ink)' }}>{actualBatchCount} câu</strong>. Bấm đúng tự động next, sai sẽ tự động lưu lại vào vòng sau.
             </div>
             <button
               type="button"
@@ -436,16 +501,27 @@ export default function LearnLoopView({
 
   // 2. STUDYING VIEW
   if (phase === 'studying' && currQ) {
-    const isCorrect = isSubmitted && isAnswerMatch(selectedAns, currQ.correctAnswer);
     const isBookmarked = bookmarks.includes(currQ.id);
     const progressPct = Math.round(((currentIndex + (isSubmitted ? 1 : 0)) / roundQueue.length) * 100);
 
     return (
-      <div className="max-w-2xl mx-auto space-y-5 py-2 sm:py-6 animate-enter">
-        {/* Top Progress Header */}
+      <div className="max-w-2xl mx-auto space-y-4 py-2 sm:py-6 animate-enter">
+        {/* Top Navigation & Status Bar */}
         <div className="space-y-2.5">
           <div className="flex items-center justify-between gap-2 flex-wrap">
             <div className="flex items-center gap-2">
+              {/* Nút Back xem lại câu trước */}
+              <button
+                type="button"
+                disabled={currentIndex === 0}
+                onClick={handlePrev}
+                className="px-2.5 min-h-[32px] rounded-lg text-xs font-medium inline-flex items-center gap-1 btn-secondary disabled:opacity-30"
+                title="Quay lại xem câu trước (Phím ←)"
+              >
+                <ArrowLeft className="w-3.5 h-3.5" />
+                <span>Câu trước</span>
+              </button>
+
               <span
                 className={`font-mono text-xs px-2.5 py-1 rounded-md font-medium ${
                   roundNumber === 1
@@ -453,10 +529,11 @@ export default function LearnLoopView({
                     : 'bg-amber-500/15 text-amber-700 dark:text-amber-300'
                 }`}
               >
-                {roundNumber === 1 ? 'Vòng 1 • Học mới' : `Vòng ${roundNumber} • Ôn lại câu sai`}
+                {roundNumber === 1 ? 'Vòng 1' : `Vòng ${roundNumber} (Ôn câu sai)`}
               </span>
+
               <span className="font-mono text-xs" style={{ color: 'var(--muted)' }}>
-                Câu {currentIndex + 1}/{roundQueue.length}
+                {currentIndex + 1}/{roundQueue.length}
               </span>
             </div>
 
@@ -510,6 +587,11 @@ export default function LearnLoopView({
                   Chọn {requiredLen} ý
                 </span>
               )}
+              {isSubmitted && isCurrentCorrect && (
+                <span className="font-mono text-[11px] px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 shrink-0">
+                  Đã làm đúng
+                </span>
+              )}
             </div>
 
             <div className="flex items-center gap-1.5 shrink-0">
@@ -554,13 +636,13 @@ export default function LearnLoopView({
                 badgeClass = 'bg-[var(--action)] text-[var(--action-ink)]';
               } else if (isSubmitted) {
                 if (isRight) {
-                  rowClass = 'border-emerald-500 bg-emerald-500/10';
+                  rowClass = 'border-emerald-500 bg-emerald-500/10 font-medium';
                   badgeClass = 'bg-emerald-600 text-white';
                 } else if (isChosen && !isRight) {
                   rowClass = 'border-rose-500 bg-rose-500/10';
                   badgeClass = 'bg-rose-600 text-white';
                 } else {
-                  rowClass = 'border-[var(--line)] opacity-50';
+                  rowClass = 'border-[var(--line)] opacity-40';
                 }
               }
 
@@ -585,34 +667,25 @@ export default function LearnLoopView({
             })}
           </div>
 
-          {/* Instant Feedback */}
-          {isSubmitted && (
+          {/* Error Feedback only if wrong (No celebration box if correct) */}
+          {isSubmitted && !isCurrentCorrect && (
             <div className="pt-4 border-t space-y-3" style={{ borderColor: 'var(--line)' }}>
-              {isCorrect ? (
-                <div className="p-3.5 rounded-xl border border-emerald-500/40 bg-emerald-500/10 flex items-center gap-2.5">
-                  <CheckCircle2 className="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0" />
-                  <div className="text-sm font-medium text-emerald-800 dark:text-emerald-200">
-                    Chính xác! Câu này đã qua.
-                  </div>
+              <div className="p-3.5 rounded-xl border border-rose-500/40 bg-rose-500/10 space-y-1">
+                <div className="flex items-center gap-2 text-sm font-medium text-rose-800 dark:text-rose-200">
+                  <XCircle className="w-4 h-4 shrink-0" />
+                  <span>
+                    {selectedAns ? `Chưa đúng (chọn ${selectedAns})` : 'Đã xem đáp án'} — Sẽ lặp lại ở vòng sau
+                  </span>
                 </div>
-              ) : (
-                <div className="p-3.5 rounded-xl border border-rose-500/40 bg-rose-500/10 space-y-1">
-                  <div className="flex items-center gap-2 text-sm font-medium text-rose-800 dark:text-rose-200">
-                    <XCircle className="w-4 h-4 shrink-0" />
-                    <span>
-                      {selectedAns ? `Chưa đúng (chọn ${selectedAns})` : 'Đã xem đáp án'} — Sẽ lặp lại ở vòng sau!
-                    </span>
-                  </div>
-                  <div className="text-xs text-rose-700 dark:text-rose-300">
-                    Đáp án đúng: <strong>{currQ.correctAnswer}</strong> —{' '}
-                    {formatOptionsText(currQ.options, currQ.correctAnswer)}
-                  </div>
+                <div className="text-xs text-rose-700 dark:text-rose-300">
+                  Đáp án đúng: <strong>{currQ.correctAnswer}</strong> —{' '}
+                  {formatOptionsText(currQ.options, currQ.correctAnswer)}
                 </div>
-              )}
+              </div>
 
               {currQ.explanation && (
                 <div
-                  className="p-4 rounded-xl border space-y-1"
+                  className="p-3.5 rounded-xl border space-y-1"
                   style={{ backgroundColor: 'var(--surface)', borderColor: 'var(--line)' }}
                 >
                   <div className="font-mono text-xs uppercase tracking-wider" style={{ color: 'var(--muted)' }}>
@@ -631,39 +704,41 @@ export default function LearnLoopView({
             className="pt-3 border-t flex items-center justify-between gap-3"
             style={{ borderColor: 'var(--line)' }}
           >
+            {/* Nút Back ở chân câu hỏi */}
+            <button
+              type="button"
+              disabled={currentIndex === 0}
+              onClick={handlePrev}
+              className="px-3.5 min-h-[42px] rounded-xl text-xs sm:text-sm font-medium inline-flex items-center gap-1.5 btn-secondary disabled:opacity-30"
+              title="Quay lại câu trước"
+            >
+              <ArrowLeft className="w-4 h-4" />
+              <span>Câu trước</span>
+            </button>
+
             {!isSubmitted ? (
-              <>
-                <span className="font-mono text-xs hidden sm:inline" style={{ color: 'var(--muted)' }}>
-                  Phím 1–4 hoặc A–D để chọn
-                </span>
-                <button
-                  type="button"
-                  onClick={handleGiveUpQuestion}
-                  className="ml-auto px-3.5 min-h-[40px] rounded-lg text-xs font-medium btn-secondary"
-                >
-                  Không nhớ (xem đáp án)
-                </button>
-              </>
+              <button
+                type="button"
+                onClick={handleGiveUpQuestion}
+                className="px-3.5 min-h-[42px] rounded-xl text-xs font-medium btn-secondary"
+              >
+                Không nhớ (xem đáp án)
+              </button>
             ) : (
-              <>
-                <span className="font-mono text-xs hidden sm:inline" style={{ color: 'var(--muted)' }}>
-                  Enter / Space để tiếp tục
+              <button
+                type="button"
+                onClick={handleNext}
+                className="group px-5 min-h-[42px] rounded-xl font-medium text-xs sm:text-sm inline-flex items-center justify-center gap-1.5 btn-primary"
+              >
+                <span>
+                  {currentIndex < roundQueue.length - 1
+                    ? 'Câu tiếp theo'
+                    : roundWrongQuestions.length > 0
+                    ? `Xem tổng kết vòng ${roundNumber}`
+                    : 'Hoàn thành gói'}
                 </span>
-                <button
-                  type="button"
-                  onClick={handleNext}
-                  className="group w-full sm:w-auto sm:ml-auto px-6 min-h-[44px] rounded-xl font-medium text-sm inline-flex items-center justify-center gap-2 btn-primary"
-                >
-                  <span>
-                    {currentIndex < roundQueue.length - 1
-                      ? 'Câu tiếp theo'
-                      : roundWrongQuestions.length > 0
-                      ? `Xem tổng kết vòng ${roundNumber}`
-                      : 'Hoàn thành gói học'}
-                  </span>
-                  <ArrowRight className="w-4 h-4 m-arrow" />
-                </button>
-              </>
+                <ArrowRight className="w-4 h-4 m-arrow" />
+              </button>
             )}
           </div>
         </div>
@@ -687,7 +762,7 @@ export default function LearnLoopView({
               Còn {roundWrongQuestions.length} câu cần làm lại
             </h2>
             <p className="text-sm" style={{ color: 'var(--muted)' }}>
-              Bạn đã trả lời đúng {roundCorrectCount}/{roundQueue.length} câu ở vòng này. Quay lại xử lý nốt các câu sai để nhớ sâu hơn nhé!
+              Đúng {roundCorrectCount}/{roundQueue.length} câu. Bấm bên dưới để quay lại làm lại ngay các câu chưa đúng.
             </p>
           </div>
 
@@ -696,7 +771,7 @@ export default function LearnLoopView({
               <div className="font-mono text-2xl font-medium text-emerald-600 dark:text-emerald-400">
                 {roundCorrectCount}
               </div>
-              <div className="text-xs mt-1 text-emerald-700 dark:text-emerald-300">Đã thuộc vòng này</div>
+              <div className="text-xs mt-1 text-emerald-700 dark:text-emerald-300">Đã đúng vòng này</div>
             </div>
             <div className="p-4 rounded-xl border border-rose-500/30 bg-rose-500/10">
               <div className="font-mono text-2xl font-medium text-rose-600 dark:text-rose-400">
@@ -747,34 +822,35 @@ export default function LearnLoopView({
     );
   }
 
-  // 4. MASTERED VIEW (0 wrong left!)
+  // 4. MASTERED VIEW (Bỏ phần chúc mừng hoa mỹ, gọn gàng, vào việc ngay)
   return (
     <div className="max-w-2xl mx-auto space-y-6 py-4 sm:py-8 animate-enter">
       <div
-        className="rounded-2xl p-6 sm:p-10 border text-center space-y-6"
+        className="rounded-2xl p-6 sm:p-8 border space-y-5"
         style={{ backgroundColor: 'var(--bg)', borderColor: 'var(--line)' }}
       >
-        <div className="w-14 h-14 rounded-2xl mx-auto flex items-center justify-center bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">
-          <Target className="w-7 h-7" />
+        <div className="flex items-center gap-3">
+          <div className="w-10 h-10 rounded-xl flex items-center justify-center bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 shrink-0">
+            <Check className="w-5 h-5" />
+          </div>
+          <div>
+            <h2 className="text-xl sm:text-2xl font-medium tracking-tight" style={{ color: 'var(--ink)' }}>
+              Đã hoàn thành gói {initialBatch.length} câu
+            </h2>
+            <p className="text-xs sm:text-sm" style={{ color: 'var(--muted)' }}>
+              {roundNumber === 1
+                ? 'Đúng 100% ngay từ vòng 1.'
+                : `Đã sửa hết ${totalMistakes} lượt sai sau ${roundNumber} vòng.`}{' '}
+              Tiến độ môn {subject} đã được cập nhật.
+            </p>
+          </div>
         </div>
 
-        <div className="space-y-2">
-          <span className="font-mono text-xs px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 font-medium">
-            Hoàn thành 100% gói {initialBatch.length} câu
-          </span>
-          <h2 className="text-2xl sm:text-3xl font-medium tracking-tight" style={{ color: 'var(--ink)' }}>
-            Xuất sắc! Bạn đã vượt qua sạch lỗi
-          </h2>
-          <p className="text-sm max-w-md mx-auto" style={{ color: 'var(--muted)' }}>
-            Hoàn tất sau <strong>{roundNumber} vòng</strong> (tổng {totalMistakes} lượt sai đã được sửa hết). Toàn bộ {initialBatch.length} câu này đã được lưu vào tiến độ đã thuộc.
-          </p>
-        </div>
-
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+        <div className="flex flex-col sm:flex-row gap-3 pt-1">
           <button
             type="button"
             onClick={() => startBatch()}
-            className="group w-full sm:w-auto px-6 min-h-[48px] rounded-xl font-medium text-sm sm:text-base inline-flex items-center justify-center gap-2 btn-primary"
+            className="group flex-1 min-h-[46px] px-5 rounded-xl font-medium text-sm inline-flex items-center justify-center gap-2 btn-primary"
           >
             <span>Học tiếp gói {batchSize} câu tiếp theo</span>
             <ArrowRight className="w-4 h-4 m-arrow" />
@@ -782,9 +858,9 @@ export default function LearnLoopView({
           <button
             type="button"
             onClick={() => setPhase('setup')}
-            className="w-full sm:w-auto px-6 min-h-[48px] rounded-xl font-medium text-sm btn-secondary"
+            className="min-h-[46px] px-5 rounded-xl font-medium text-sm btn-secondary"
           >
-            Về cấu hình
+            Về menu gói
           </button>
         </div>
       </div>

@@ -1,11 +1,11 @@
 import React from 'react';
-import { BookOpen, Layers, Sparkles, Sun, Moon, Target, Zap } from 'lucide-react';
+import { BookOpen, Layers, Sparkles, Sun, Moon, Target, FileCheck2 } from 'lucide-react';
 import { SUBJECTS } from '../utils/questionUtils';
 
 const NAV_ITEMS = [
   { id: 'quiz', label: 'Luyện đề', shortLabel: 'Thi', icon: Sparkles },
   { id: 'learn', label: 'Học gói', shortLabel: 'Học gói', icon: Target },
-  { id: 'reflex', label: 'Phản xạ', shortLabel: 'Phản xạ', icon: Zap },
+  { id: 'cram', label: 'Ôn cấp tốc', shortLabel: 'Cấp tốc', icon: FileCheck2 },
   { id: 'flashcard', label: 'Flashcard', shortLabel: 'Thẻ', icon: Layers },
   { id: 'bank', label: 'Ngân hàng', shortLabel: 'Kho', icon: BookOpen },
 ];
