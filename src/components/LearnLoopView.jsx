@@ -30,6 +30,7 @@ export default function LearnLoopView({
 }) {
   const storagePrefix = subject === 'PRM393' ? 'prm' : subject.toLowerCase();
   const learnedKey = `${storagePrefix}_learn_completed_ids`;
+  const mistakesKey = `${storagePrefix}_learn_mistake_counts`;
 
   const [batchSize, setBatchSize] = useState(20);
   const [sourceFilter, setSourceFilter] = useState('UNLEARNED');
@@ -41,6 +42,14 @@ export default function LearnLoopView({
       return [];
     }
   });
+  const [mistakeCounts, setMistakeCounts] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem(mistakesKey) || '{}');
+    } catch {
+      return {};
+    }
+  });
+  const [isHardReviewMode, setIsHardReviewMode] = useState(false);
 
   // Session state: 'setup' | 'studying' | 'all_completed'
   const [phase, setPhase] = useState('setup');
@@ -69,6 +78,12 @@ export default function LearnLoopView({
       localStorage.setItem(learnedKey, JSON.stringify(completedIds));
     } catch {}
   }, [completedIds, learnedKey]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(mistakesKey, JSON.stringify(mistakeCounts));
+    } catch {}
+  }, [mistakeCounts, mistakesKey]);
 
   useEffect(() => {
     return () => {
@@ -104,6 +119,35 @@ export default function LearnLoopView({
     ? Math.round((learnedCount / dedupedAll.length) * 100)
     : 0;
 
+  const hardQuestions = useMemo(
+    () => dedupedAll.filter((q) => (mistakeCounts[q.id] || 0) > 2),
+    [dedupedAll, mistakeCounts]
+  );
+
+  const startHardReviewBatch = (list) => {
+    if (advanceTimerRef.current) clearTimeout(advanceTimerRef.current);
+    const nextList = [...list];
+    if (orderMode === 'random') {
+      nextList.sort(() => 0.5 - Math.random());
+    }
+    setIsHardReviewMode(true);
+    setInitialBatch(nextList);
+    setRoundQueue(nextList);
+    setRoundNumber(1);
+    setCurrentIndex(0);
+    setRoundAnswers({});
+    setRoundWrongQuestions([]);
+    setRoundCorrectCount(0);
+    setTotalMistakes(0);
+    setIsAdvancing(false);
+    setPhase('studying');
+
+    setToastMessage(`Tổng kết: Tự động ôn lại ${nextList.length} câu từng sai quá 2 lần`);
+    setTimeout(() => {
+      setToastMessage(null);
+    }, 2600);
+  };
+
   const startBatch = (customPool = null) => {
     if (advanceTimerRef.current) clearTimeout(advanceTimerRef.current);
     const base = customPool || availablePool;
@@ -117,6 +161,7 @@ export default function LearnLoopView({
     }
     const batch = picked.slice(0, Math.min(batchSize, picked.length));
 
+    setIsHardReviewMode(false);
     setInitialBatch(batch);
     setRoundQueue(batch);
     setRoundNumber(1);
@@ -150,7 +195,12 @@ export default function LearnLoopView({
 
     const base = sourceFilter === 'UNLEARNED' ? pool : pool.filter((q) => !doneSet.has(q.id));
     if (base.length === 0) {
-      setPhase('all_completed');
+      // Sau khi hoàn thành 100% tổng tiến độ -> Tự động xuất hiện lại các câu làm sai quá 2 lần
+      if (hardQuestions.length > 0) {
+        startHardReviewBatch(hardQuestions);
+      } else {
+        setPhase('all_completed');
+      }
       return;
     }
 
@@ -215,6 +265,20 @@ export default function LearnLoopView({
 
   const finishOrNextRound = (currentWrongList) => {
     if (currentWrongList.length === 0) {
+      if (isHardReviewMode) {
+        // Đã ôn sạch lỗi các câu sai > 2 lần -> xóa số lần sai của các câu vừa chinh phục
+        const clearedIds = new Set(initialBatch.map((q) => q.id));
+        setMistakeCounts((prev) => {
+          const next = { ...prev };
+          clearedIds.forEach((id) => {
+            delete next[id];
+          });
+          return next;
+        });
+        setIsHardReviewMode(false);
+        setPhase('all_completed');
+        return;
+      }
       // Hoàn thành sạch lỗi -> Lưu tiến độ và NEXT LUÔN sang gói mới
       const batchIds = initialBatch.map((q) => q.id);
       const nextCompleted = Array.from(new Set([...completedIds, ...batchIds]));
@@ -258,6 +322,10 @@ export default function LearnLoopView({
       }, 150);
     } else {
       setTotalMistakes((prev) => prev + 1);
+      setMistakeCounts((prev) => ({
+        ...prev,
+        [question.id]: (prev[question.id] || 0) + 1,
+      }));
       const nextWrong = wrongSnapshot.some((item) => item.id === question.id)
         ? wrongSnapshot
         : [...wrongSnapshot, question];
@@ -316,6 +384,10 @@ export default function LearnLoopView({
       },
     }));
     setTotalMistakes((prev) => prev + 1);
+    setMistakeCounts((prev) => ({
+      ...prev,
+      [currQ.id]: (prev[currQ.id] || 0) + 1,
+    }));
     const nextWrong = roundWrongQuestions.some((item) => item.id === currQ.id)
       ? roundWrongQuestions
       : [...roundWrongQuestions, currQ];
@@ -325,6 +397,8 @@ export default function LearnLoopView({
   const handleResetProgress = () => {
     if (window.confirm(`Đặt lại toàn bộ tiến độ học cuốn chiếu môn ${subject}?`)) {
       setCompletedIds([]);
+      setMistakeCounts({});
+      setIsHardReviewMode(false);
     }
   };
 
@@ -428,6 +502,21 @@ export default function LearnLoopView({
               style={{ width: `${learnedPct}%` }}
             />
           </div>
+          {hardQuestions.length > 0 && (
+            <div className="flex items-center justify-between gap-2 pt-1 text-xs">
+              <span className="font-mono text-rose-600 dark:text-rose-400">
+                Có {hardQuestions.length} câu sai quá 2 lần (sẽ tự động ôn lại khi đạt 100%)
+              </span>
+              <button
+                type="button"
+                onClick={() => startHardReviewBatch(hardQuestions)}
+                className="font-medium underline hover:opacity-80 shrink-0"
+                style={{ color: 'var(--ink)' }}
+              >
+                Ôn ngay
+              </button>
+            </div>
+          )}
         </div>
 
         {/* Config Card */}
@@ -633,12 +722,18 @@ export default function LearnLoopView({
 
               <span
                 className={`font-mono text-xs px-2.5 py-1 rounded-md font-medium ${
-                  roundNumber === 1
+                  isHardReviewMode
+                    ? 'bg-rose-500/15 text-rose-700 dark:text-rose-300'
+                    : roundNumber === 1
                     ? 'bg-[var(--inv-bg)] text-[var(--inv-ink)]'
                     : 'bg-amber-500/15 text-amber-700 dark:text-amber-300'
                 }`}
               >
-                {roundNumber === 1 ? 'Vòng 1' : `Vòng ${roundNumber} (Làm lại câu sai)`}
+                {isHardReviewMode
+                  ? `Ôn câu sai > 2 lần (Vòng ${roundNumber})`
+                  : roundNumber === 1
+                  ? 'Vòng 1'
+                  : `Vòng ${roundNumber} (Làm lại câu sai)`}
               </span>
 
               <span className="font-mono text-xs" style={{ color: 'var(--muted)' }}>
