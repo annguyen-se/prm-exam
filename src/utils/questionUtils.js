@@ -53,12 +53,62 @@ export const dedupeQuestions = (list) => {
 
 export const buildDuplicateQuestionMap = (list) => {
   const norm = (s) => (s || '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+  const getAnsSig = (q) =>
+    (q.correctAnswer || '')
+      .split('')
+      .map((k) => q.options?.[k])
+      .filter(Boolean)
+      .map(norm)
+      .sort()
+      .join('|');
+
+  const parent = new Map(list.map((q) => [q.id, q.id]));
+  const find = (id) => {
+    let cur = id;
+    while (parent.get(cur) !== cur) cur = parent.get(cur);
+    let p = id;
+    while (p !== cur) {
+      const nxt = parent.get(p);
+      parent.set(p, cur);
+      p = nxt;
+    }
+    return cur;
+  };
+  const union = (a, b) => {
+    const ra = find(a);
+    const rb = find(b);
+    if (ra !== rb) parent.set(rb, ra);
+  };
+
+  const byQuestion = new Map();
+  const byPrefixAns = new Map();
+
+  list.forEach((q) => {
+    const qNorm = norm(q.question);
+    if (!qNorm) return;
+
+    if (byQuestion.has(qNorm)) {
+      union(byQuestion.get(qNorm), q.id);
+    } else {
+      byQuestion.set(qNorm, q.id);
+    }
+
+    const ansSig = getAnsSig(q);
+    if (qNorm.length >= 30 && ansSig.length >= 10) {
+      const prefKey = `${qNorm.slice(0, 45)}__${ansSig}`;
+      if (byPrefixAns.has(prefKey)) {
+        union(byPrefixAns.get(prefKey), q.id);
+      } else {
+        byPrefixAns.set(prefKey, q.id);
+      }
+    }
+  });
+
   const groups = new Map();
   list.forEach((q) => {
-    const key = norm(q.question);
-    if (!key) return;
-    if (!groups.has(key)) groups.set(key, []);
-    groups.get(key).push(q);
+    const root = find(q.id);
+    if (!groups.has(root)) groups.set(root, []);
+    groups.get(root).push(q);
   });
 
   const dupMap = {};
