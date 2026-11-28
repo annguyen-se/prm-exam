@@ -589,6 +589,33 @@ export default function LearnLoopView({
           </div>
         )}
 
+        {/* Overall Tracking Bar across all questions */}
+        <div
+          className="rounded-xl px-3.5 py-2.5 border space-y-1.5"
+          style={{ backgroundColor: 'var(--bg)', borderColor: 'var(--line)' }}
+        >
+          <div className="flex items-center justify-between gap-2 font-mono text-xs">
+            <span style={{ color: 'var(--muted)' }}>
+              Tổng tiến độ {subject}:{' '}
+              <strong style={{ color: 'var(--ink)' }}>
+                {learnedCount}/{dedupedAll.length} câu
+              </strong>
+            </span>
+            <span className="font-semibold text-emerald-600 dark:text-emerald-400 tabular-nums">
+              {learnedPct}%
+            </span>
+          </div>
+          <div
+            className="w-full h-1.5 rounded-full overflow-hidden"
+            style={{ backgroundColor: 'var(--surface)' }}
+          >
+            <div
+              className="h-full bg-emerald-500 transition-all duration-300"
+              style={{ width: `${learnedPct}%` }}
+            />
+          </div>
+        </div>
+
         {/* Top Navigation & Status Bar */}
         <div className="space-y-2.5">
           <div className="flex items-center justify-between gap-2 flex-wrap">
