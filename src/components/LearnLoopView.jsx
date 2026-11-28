@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import {
+  AlertTriangle,
   ArrowLeft,
   ArrowRight,
   Bookmark,
@@ -13,6 +14,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import {
+  buildDuplicateQuestionMap,
   dedupeQuestions,
   formatOptionsText,
   isAnswerMatch,
@@ -68,6 +70,7 @@ export default function LearnLoopView({
   const advanceTimerRef = useRef(null);
 
   const dedupedAll = useMemo(() => dedupeQuestions(allQuestions), [allQuestions]);
+  const duplicateMap = useMemo(() => buildDuplicateQuestionMap(dedupedAll), [dedupedAll]);
   const exams = useMemo(
     () => Array.from(new Set(allQuestions.map((q) => q.exam))),
     [allQuestions]
@@ -322,10 +325,26 @@ export default function LearnLoopView({
       }, 150);
     } else {
       setTotalMistakes((prev) => prev + 1);
+      const prevCount = mistakeCounts[question.id] || 0;
+      const twins = duplicateMap[question.id] || [];
+      const twinMistakes = twins.reduce((sum, t) => sum + (mistakeCounts[t.id] || 0), 0);
+
       setMistakeCounts((prev) => ({
         ...prev,
         [question.id]: (prev[question.id] || 0) + 1,
       }));
+
+      if (twins.length > 0 || prevCount > 0 || twinMistakes > 0) {
+        const msg =
+          twins.length > 0
+            ? `⚠️ Câu lặp lại (có ${twins.length + 1} câu giống nhau) — chú ý kẻo sai tiếp!`
+            : `⚠️ Câu này bạn đã làm sai ${prevCount + 1} lần rồi!`;
+        setToastMessage(msg);
+        setTimeout(() => {
+          setToastMessage(null);
+        }, 2800);
+      }
+
       const nextWrong = wrongSnapshot.some((item) => item.id === question.id)
         ? wrongSnapshot
         : [...wrongSnapshot, question];
@@ -872,36 +891,67 @@ export default function LearnLoopView({
           </div>
 
           {/* Error Feedback only if wrong */}
-          {isSubmitted && !isCurrentCorrect && (
-            <div className="pt-4 border-t space-y-3" style={{ borderColor: 'var(--line)' }}>
-              <div className="p-3.5 rounded-xl border border-rose-500/40 bg-rose-500/10 space-y-1">
-                <div className="flex items-center gap-2 text-sm font-medium text-rose-800 dark:text-rose-200">
-                  <XCircle className="w-4 h-4 shrink-0" />
-                  <span>
-                    {selectedAns ? `Chưa đúng (chọn ${selectedAns})` : 'Đã xem đáp án'} — Sẽ lặp lại ở vòng sau
-                  </span>
-                </div>
-                <div className="text-xs text-rose-700 dark:text-rose-300">
-                  Đáp án đúng: <strong>{currQ.correctAnswer}</strong> —{' '}
-                  {formatOptionsText(currQ.options, currQ.correctAnswer)}
-                </div>
-              </div>
+          {isSubmitted && !isCurrentCorrect && (() => {
+            const twins = duplicateMap[currQ.id] || [];
+            const selfMistakes = mistakeCounts[currQ.id] || 0;
+            const twinMistakes = twins.reduce((sum, t) => sum + (mistakeCounts[t.id] || 0), 0);
+            const isRepeatedWrong = twins.length > 0 || selfMistakes > 1 || twinMistakes > 0;
 
-              {currQ.explanation && (
-                <div
-                  className="p-3.5 rounded-xl border space-y-1"
-                  style={{ backgroundColor: 'var(--surface)', borderColor: 'var(--line)' }}
-                >
-                  <div className="font-mono text-xs uppercase tracking-wider" style={{ color: 'var(--muted)' }}>
-                    Giải thích
+            return (
+              <div className="pt-4 border-t space-y-3" style={{ borderColor: 'var(--line)' }}>
+                {isRepeatedWrong && (
+                  <div className="p-3.5 rounded-xl border border-amber-500/50 bg-amber-500/15 space-y-1">
+                    <div className="flex items-center gap-2 text-sm font-semibold text-amber-800 dark:text-amber-200">
+                      <AlertTriangle className="w-4 h-4 shrink-0" />
+                      <span>
+                        {twins.length > 0
+                          ? `Thông báo: Đây là câu lặp lại (${twins.length + 1} câu giống nhau trong bộ đề)`
+                          : `Thông báo: Bạn đã làm sai câu này ${selfMistakes} lần`}
+                      </span>
+                    </div>
+                    {twins.length > 0 && (
+                      <div className="text-xs text-amber-800/90 dark:text-amber-300">
+                        Trùng với:{' '}
+                        {twins
+                          .slice(0, 3)
+                          .map((t) => `#${t.questionNumber} (${t.exam})`)
+                          .join(', ')}
+                        {twins.length > 3 ? ` và ${twins.length - 3} câu khác` : ''}
+                        {twinMistakes > 0 ? ` • Đã từng sai câu trùng ${twinMistakes} lần` : ''}
+                      </div>
+                    )}
                   </div>
-                  <p className="text-sm leading-relaxed whitespace-pre-line" style={{ color: 'var(--ink)' }}>
-                    {currQ.explanation}
-                  </p>
+                )}
+
+                <div className="p-3.5 rounded-xl border border-rose-500/40 bg-rose-500/10 space-y-1">
+                  <div className="flex items-center gap-2 text-sm font-medium text-rose-800 dark:text-rose-200">
+                    <XCircle className="w-4 h-4 shrink-0" />
+                    <span>
+                      {selectedAns ? `Chưa đúng (chọn ${selectedAns})` : 'Đã xem đáp án'} — Sẽ lặp lại ở vòng sau
+                    </span>
+                  </div>
+                  <div className="text-xs text-rose-700 dark:text-rose-300">
+                    Đáp án đúng: <strong>{currQ.correctAnswer}</strong> —{' '}
+                    {formatOptionsText(currQ.options, currQ.correctAnswer)}
+                  </div>
                 </div>
-              )}
-            </div>
-          )}
+
+                {currQ.explanation && (
+                  <div
+                    className="p-3.5 rounded-xl border space-y-1"
+                    style={{ backgroundColor: 'var(--surface)', borderColor: 'var(--line)' }}
+                  >
+                    <div className="font-mono text-xs uppercase tracking-wider" style={{ color: 'var(--muted)' }}>
+                      Giải thích
+                    </div>
+                    <p className="text-sm leading-relaxed whitespace-pre-line" style={{ color: 'var(--ink)' }}>
+                      {currQ.explanation}
+                    </p>
+                  </div>
+                )}
+              </div>
+            );
+          })()}
 
           {/* Action Footer */}
           <div

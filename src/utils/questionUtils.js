@@ -50,3 +50,24 @@ export const dedupeQuestions = (list) => {
     return true;
   });
 };
+
+export const buildDuplicateQuestionMap = (list) => {
+  const norm = (s) => (s || '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+  const groups = new Map();
+  list.forEach((q) => {
+    const key = norm(q.question);
+    if (!key) return;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(q);
+  });
+
+  const dupMap = {};
+  groups.forEach((items) => {
+    if (items.length > 1) {
+      items.forEach((q) => {
+        dupMap[q.id] = items.filter((other) => other.id !== q.id);
+      });
+    }
+  });
+  return dupMap;
+};
