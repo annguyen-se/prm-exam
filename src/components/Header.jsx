@@ -1,11 +1,10 @@
 import React from 'react';
-import { BookOpen, Layers, Sparkles, Sun, Moon, Target, FileCheck2 } from 'lucide-react';
+import { BookOpen, Layers, Sparkles, Sun, Moon, Target } from 'lucide-react';
 import { SUBJECTS } from '../utils/questionUtils';
 
 const NAV_ITEMS = [
   { id: 'quiz', label: 'Luyện đề', shortLabel: 'Thi', icon: Sparkles },
-  { id: 'learn', label: 'Học gói', shortLabel: 'Học gói', icon: Target },
-  { id: 'cram', label: 'Ôn cấp tốc', shortLabel: 'Cấp tốc', icon: FileCheck2 },
+  { id: 'learn', label: 'Học gói', shortLabel: 'Học', icon: Target },
   { id: 'flashcard', label: 'Flashcard', shortLabel: 'Thẻ', icon: Layers },
   { id: 'bank', label: 'Ngân hàng', shortLabel: 'Kho', icon: BookOpen },
 ];
@@ -101,7 +100,7 @@ export default function Header({
                   type="button"
                   onClick={() => setMode(id)}
                   aria-current={active ? 'page' : undefined}
-                  className="flex items-center gap-1.5 px-2.5 lg:px-3 py-1.5 rounded-md text-xs lg:text-sm font-medium transition-colors min-h-[34px] whitespace-nowrap"
+                  className="flex items-center gap-1.5 px-3 lg:px-3.5 py-1.5 rounded-md text-xs lg:text-sm font-medium transition-colors min-h-[34px] whitespace-nowrap"
                   style={
                     active
                       ? { backgroundColor: 'var(--bg)', color: 'var(--ink)', boxShadow: '0 1px 2px rgba(0,0,0,0.06)' }
@@ -144,7 +143,7 @@ export default function Header({
           className="md:hidden pb-2.5 -mx-1 px-1 flex items-center gap-1 overflow-x-auto"
           aria-label="Chế độ học trên di động"
         >
-          {NAV_ITEMS.map(({ id, shortLabel, icon: Icon }) => {
+          {NAV_ITEMS.map(({ id, label, icon: Icon }) => {
             const active = mode === id;
             return (
               <button
@@ -168,7 +167,7 @@ export default function Header({
                 }
               >
                 <Icon className="w-3.5 h-3.5 shrink-0" />
-                <span>{shortLabel}</span>
+                <span>{label}</span>
               </button>
             );
           })}

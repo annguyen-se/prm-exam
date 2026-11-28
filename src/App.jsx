@@ -3,7 +3,6 @@ import { SUBJECTS } from './utils/questionUtils';
 import Header from './components/Header';
 import QuizView from './components/QuizView';
 import LearnLoopView from './components/LearnLoopView';
-import CramSheetView from './components/CramSheetView';
 import FlashcardView from './components/FlashcardView';
 import BankView from './components/BankView';
 import LightboxModal from './components/LightboxModal';
@@ -94,16 +93,6 @@ export default function App() {
         )}
         {mode === 'learn' && (
           <LearnLoopView
-            key={subject}
-            subject={subject}
-            allQuestions={questions}
-            bookmarks={subjectBookmarks}
-            toggleBookmark={toggleBookmark}
-            onOpenImage={setLightboxImage}
-          />
-        )}
-        {mode === 'cram' && (
-          <CramSheetView
             key={subject}
             subject={subject}
             allQuestions={questions}
