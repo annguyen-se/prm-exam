@@ -2,6 +2,7 @@ import React, { useState, useEffect, useMemo } from 'react';
 import { SUBJECTS } from './utils/questionUtils';
 import Header from './components/Header';
 import QuizView from './components/QuizView';
+import LearnLoopView from './components/LearnLoopView';
 import FlashcardView from './components/FlashcardView';
 import BankView from './components/BankView';
 import LightboxModal from './components/LightboxModal';
@@ -84,6 +85,16 @@ export default function App() {
             key={subject}
             subject={subject}
             subtitle={activeSubject.subtitle}
+            allQuestions={questions}
+            bookmarks={subjectBookmarks}
+            toggleBookmark={toggleBookmark}
+            onOpenImage={setLightboxImage}
+          />
+        )}
+        {mode === 'learn' && (
+          <LearnLoopView
+            key={subject}
+            subject={subject}
             allQuestions={questions}
             bookmarks={subjectBookmarks}
             toggleBookmark={toggleBookmark}
