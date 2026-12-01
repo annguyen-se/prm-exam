@@ -2,6 +2,7 @@ import prmQuestions from '../data/questions.json';
 import ite302cQuestions from '../data/ite302c_questions.json';
 import mln122Questions from '../data/mln122_questions.json';
 import mln131Questions from '../data/mln131_questions.json';
+import hcm202Questions from '../data/hcm202_questions.json';
 
 export const SUBJECTS = {
   PRM393: {
@@ -27,6 +28,12 @@ export const SUBJECTS = {
     subtitle: 'Chủ nghĩa xã hội khoa học',
     placeholder: 'Tìm kiếm theo từ khóa (giai cấp công nhân, dân tộc, tôn giáo, gia đình...)...',
     questions: mln131Questions,
+  },
+  HCM202: {
+    code: 'HCM202',
+    subtitle: 'Tư tưởng Hồ Chí Minh',
+    placeholder: 'Tìm kiếm theo từ khóa (độc lập dân tộc, đại đoàn kết, đạo đức, văn hóa...)...',
+    questions: hcm202Questions,
   },
 };
 
