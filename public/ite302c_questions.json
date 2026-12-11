@@ -8312,7 +8312,7 @@
     "id": "ite302c___sp26___fe_015",
     "exam": "ITE302c - SP26 - FE",
     "questionNumber": 15,
-    "question": "Dép ån: { B, C, D} Which of the following statements are promoted by the categorical imperative? (Select three.)",
+    "question": "Which of the following statements are promoted by the categorical imperative? (Select three.)",
     "options": {
       "A": "You have a moral duty to choose your actions based on their potential outcomes.",
       "B": "Act in such a way that your actions may become a universal law.",
@@ -13233,12 +13233,12 @@
     "questionNumber": 43,
     "question": "Which international standard provides guidelines for AI governance? A ISO 27001",
     "options": {
-      "A": "IEEE Standards",
-      "B": "ISO/IEC 42001",
-      "C": "HIPAA",
-      "D": ">xanh"
+      "A": "ISO 27001",
+      "B": "IEEE Standards",
+      "C": "ISO/IEC 42001",
+      "D": "HIPAA"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "explanation": "ISO/IEC 42001 là tiêu chuẩn quốc tế đầu tiên về hệ thống quản lý trí tuệ nhân tạo (AIMS), cung cấp các hướng dẫn toàn diện cho việc quản trị AI trong tổ chức.",
     "image": "ITE302c - SU26 - FE - RE/ITE302c SU26 FE RE_043.webp"
   },
@@ -13506,7 +13506,7 @@
       "A": "Discovering new information via inference",
       "B": "Analysing an individual's emotional stimulus and response patterns",
       "C": "Comparing multiple data points or sets",
-      "D": "Comparing people of different demographic groups D6p ån: AC"
+      "D": "Comparing people of different demographic groups"
     },
     "correctAnswer": "AC",
     "explanation": "Quá trình tương quan chéo dữ liệu (cross-correlation) bao gồm việc đối chiếu nhiều điểm dữ liệu hoặc tập dữ liệu khác nhau (C) nhằm suy luận và khám phá ra thông tin mới (A).",
@@ -13521,7 +13521,7 @@
       "A": "whyo",
       "B": "how?",
       "C": "wh00",
-      "D": "whatQ Dép ån: A"
+      "D": "whatQ"
     },
     "correctAnswer": "A",
     "explanation": "Khi áp dụng trong các hệ thống gợi ý (recommendation engines), thuật toán có khả năng giải thích giúp trả lời câu hỏi \"Tại sao\" (Why) sản phẩm hoặc nội dung đó được đề xuất cho người dùng.",
@@ -13536,7 +13536,7 @@
       "A": "Because the model includes too much noise.",
       "B": "Because the model is too complex.",
       "C": "Because the model won't generalze to the entire population.",
-      "D": "Because the model has a temporal bias. Dép ån: C"
+      "D": "Because the model has a temporal bias."
     },
     "correctAnswer": "C",
     "explanation": "Mô hình bị quá khớp (overfitted) với dữ liệu huấn luyện sẽ học thuộc đặc trưng riêng của mẫu huấn luyện và không thể tổng quát hóa tốt cho toàn bộ quần thể thực tế, gây ra bất công cho các nhóm thiểu số hoặc chưa gặp.",
@@ -13551,7 +13551,7 @@
       "A": "government",
       "B": "privacy",
       "C": "competition",
-      "D": "game theory Dép ån: D"
+      "D": "game theory"
     },
     "correctAnswer": "D",
     "explanation": "Việc cải thiện kết quả chung của cả nhóm thông qua hệ thống gợi ý có thể giải thích là ví dụ về ứng dụng lý thuyết trò chơi (game theory) để điều chỉnh hành vi và tối ưu hóa lợi ích tập thể.",
@@ -13566,7 +13566,7 @@
       "A": "It supports profitable research innovations and intellectual property",
       "B": "It supports accountability and makes it more explicit",
       "C": "It supports consistency of behavior and unification of culture.",
-      "D": "It supports improved sales and marketing results- D6p ån: BC"
+      "D": "It supports improved sales and marketing results-"
     },
     "correctAnswer": "BC",
     "explanation": "Các chính sách tổ chức được xác định rõ ràng giúp củng cố trách nhiệm giải trình một cách tường minh hơn (B) và duy trì sự nhất quán trong hành vi cũng như thống nhất văn hóa chung (C).",
@@ -13581,7 +13581,7 @@
       "A": "Maximum automation",
       "B": "Fail-safe mechanisms and human oversight",
       "C": "Fastest response times",
-      "D": "Lowest operational costs D6p ån: B"
+      "D": "Lowest operational costs"
     },
     "correctAnswer": "B",
     "explanation": "Yếu tố an toàn then chốt đối với hệ thống AI là trang bị các cơ chế dự phòng an toàn khi gặp lỗi (fail-safe) và duy trì sự giám sát của con người (human oversight) để kịp thời can thiệp.",
@@ -13596,7 +13596,7 @@
       "A": "explicitly private column",
       "B": "quasi-identifier",
       "C": "non-sensitive column",
-      "D": "sensitive column IMI 1.4 Dåp 6n: D"
+      "D": "sensitive column IMI 1.4"
     },
     "correctAnswer": "D",
     "explanation": "Thuộc tính trong tập dữ liệu tuy không trực tiếp định danh cá nhân nhưng chứa thông tin riêng tư cần được bảo vệ (như bệnh án, thu nhập) được gọi là cột nhạy cảm (sensitive column).",
@@ -13608,12 +13608,12 @@
     "questionNumber": 8,
     "question": "At which level of differential privacy is the outcome secured from even the people collecting answers? k-anonymous",
     "options": {
-      "A": "global",
-      "B": "local",
-      "C": "premium",
-      "D": "D6p ån: C"
+      "A": "k-anonymous",
+      "B": "global",
+      "C": "local",
+      "D": "premium"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "explanation": "Ở mức độ bảo mật vi phân cục bộ (local differential privacy), dữ liệu của người dùng được làm nhiễu ngay trước khi gửi đi nên kết quả được bảo vệ ngay cả trước bên thu thập dữ liệu.",
     "image": "ITE302c - SU26 - FE/ITE302c SU26 FE_008.webp"
   },
@@ -13626,7 +13626,7 @@
       "A": "A loss of life resulting from specific circumstances.",
       "B": "A brief delay in the conveyance of a commercial transaction.",
       "C": "The rights of individuals or communities.",
-      "D": "The health and well-being of individuals or communities. Dép 6n: CD"
+      "D": "The health and well-being of individuals or communities."
     },
     "correctAnswer": "CD",
     "explanation": "Trong Đánh giá tác động thuật toán (AIA) mức độ 2 (tác động trung bình), các yếu tố có thể bị ảnh hưởng ở mức vừa phải bao gồm quyền của cá nhân hoặc cộng đồng (C) và sức khỏe, phúc lợi của cá nhân hoặc cộng đồng (D).",
@@ -13641,7 +13641,7 @@
       "A": "Radioactive data tracing can be used to modifi,' the label.",
       "B": "Radioactive data tracing doesn't impact a model's performance.",
       "C": "Radioactive data tracing targets language-based input",
-      "D": "Radioactive data tracing makes the modification perceptible to human beings. D6p ån: B"
+      "D": "Radioactive data tracing makes the modification perceptible to human beings."
     },
     "correctAnswer": "B",
     "explanation": "Ưu điểm chính của kỹ thuật đánh dấu dữ liệu phóng xạ (radioactive data tracing) so với các phương pháp chỉnh sửa đầu vào trước đây là nó giúp kiểm tra dữ liệu huấn luyện mà không làm giảm hiệu năng của mô hình.",
@@ -13656,7 +13656,7 @@
       "A": "Computer forensics tools",
       "B": "Media codecs",
       "C": "Encryption protocols",
-      "D": "Version control systems Dép ån: C"
+      "D": "Version control systems"
     },
     "correctAnswer": "C",
     "explanation": "SSL, TLS và SSH đều là các giao thức mã hóa (encryption protocols) dùng để bảo vệ tính bí mật và toàn vẹn của dữ liệu khi truyền tải qua mạng máy tính.",
@@ -13671,7 +13671,7 @@
       "A": "Implementing solutions immediately",
       "B": "Identifying potential ethical risks",
       "C": "Consulting legal counsel",
-      "D": "Measuring financial impact D6p ån: B Exåfii"
+      "D": "Measuring financial impact"
     },
     "correctAnswer": "B",
     "explanation": "Bước đầu tiên trong quy trình phân tích rủi ro đạo đức là nhận diện các rủi ro đạo đức tiềm ẩn (identifying potential ethical risks) trước khi đánh giá mức độ và đưa ra biện pháp xử lý.",
@@ -13686,7 +13686,7 @@
       "A": "Elimination",
       "B": "Mitigation",
       "C": "Analysis",
-      "D": "Identification ån: BCD"
+      "D": "Identification"
     },
     "correctAnswer": "BCD",
     "explanation": "Ba tác vụ cốt lõi trong quy trình quản lý rủi ro tổng thể bao gồm nhận diện rủi ro (Identification), phân tích rủi ro (Analysis) và giảm thiểu rủi ro (Mitigation).",
@@ -13701,7 +13701,7 @@
       "A": "There is a weak negative correlation between both variables.",
       "B": "There is a weak positive correlation between both variables.",
       "C": "There is a strong negative correlation between both variables.",
-      "D": "There is a strong positive correlation between both variables. Dép ån: D"
+      "D": "There is a strong positive correlation between both variables."
     },
     "correctAnswer": "D",
     "explanation": "Biểu đồ phân tán giữa Tổng thu nhập (GrossIncome) và Doanh thu (Revenue) cho thấy hai biến cùng tăng chặt chẽ với nhau, thể hiện mối tương quan dương mạnh (strong positive correlation).",
@@ -13716,7 +13716,7 @@
       "A": "Tracking deviance from norms",
       "B": "Optimizing costs of operation",
       "C": "Restoring compromised functionality through a system rollback",
-      "D": "Holding employees more accountable D6p ån: AC"
+      "D": "Holding employees more accountable"
     },
     "correctAnswer": "AC",
     "explanation": "Việc thiết lập hành vi chuẩn của hệ thống (baseline) mang lại hai lợi ích chính: theo dõi các sai lệch bất thường so với chuẩn (A) và khôi phục chức năng bị xâm phạm thông qua quay lui hệ thống (C).",
@@ -13731,7 +13731,7 @@
       "A": "How companies report their earnings",
       "B": "How users understand and interpret AI decisions",
       "C": "The programming language used",
-      "D": "The data storage method D6p ån: B"
+      "D": "The data storage method"
     },
     "correctAnswer": "B",
     "explanation": "Trong AI có đạo đức, thuật ngữ khả năng giải thích (explainability) đề cập đến mức độ mà người dùng có thể hiểu và diễn giải được cách hệ thống AI đưa ra các quyết định.",
@@ -13746,7 +13746,7 @@
       "A": "Being honest and up front",
       "B": "Communicating only as needed",
       "C": "Presenting a face of the organization",
-      "D": "Focusing on positive feedback D6p ån: AC Exactn"
+      "D": "Focusing on positive feedback"
     },
     "correctAnswer": "AC",
     "explanation": "Hai chiến lược hiệu quả khi phát ngôn trên mạng xã hội trong truyền thông tổ chức là trung thực, thẳng thắn (A) và thể hiện gương mặt đại diện nhất quán, nhân văn của tổ chức (C).",
@@ -13761,7 +13761,7 @@
       "A": "Providing prompt responses to customer questions about the decisions made by data-driven systems.",
       "B": "Providing information about data-driven systems in simple, easy-to-understand terms.",
       "C": "Providing in-depth white papers on the algorithms that underlie data-driven systems.",
-      "D": "Providing guidelines for how customers can keep their private data secure when using data-driven systems. Dép ån: AB"
+      "D": "Providing guidelines for how customers can keep their private data secure when using data-driven systems."
     },
     "correctAnswer": "AB",
     "explanation": "Để đảm bảo tính minh bạch và khả năng giải thích từ góc độ khách hàng, tổ chức cần phản hồi kịp thời các thắc mắc về quyết định của hệ thống (A) và trình bày thông tin bằng ngôn ngữ đơn giản, dễ hiểu (B), thay vì dùng tài liệu học thuật phức tạp hay chỉ hướng dẫn bảo mật.",
@@ -13773,12 +13773,12 @@
     "questionNumber": 19,
     "question": "Which of the following are challenges that can anse if you fail to communicate about the social impact of ethical risks (select two.) Decreased corporate revenue",
     "options": {
-      "A": "Reduced of brand loyalty",
-      "B": "Disenfranchisement",
-      "C": "Erosion of rights",
-      "D": "Dép ån: CD"
+      "A": "Decreased corporate revenue",
+      "B": "Reduced of brand loyalty",
+      "C": "Disenfranchisement",
+      "D": "Erosion of rights"
     },
-    "correctAnswer": "BC",
+    "correctAnswer": "CD",
     "explanation": "Không truyền thông về tác động xã hội của rủi ro đạo đức dẫn đến các hệ lụy xã hội như tước đoạt quyền tiếng nói/tham gia của người dân (Disenfranchisement - B) và xói mòn các quyền cơ bản (Erosion of rights - C), trong khi giảm doanh thu hay lòng trung thành thương hiệu thuộc tác động kinh doanh.",
     "image": "ITE302c - SU26 - FE/ITE302c SU26 FE_019.webp"
   },
@@ -13791,7 +13791,7 @@
       "A": "Communicate information through a single voice",
       "B": "Disseminate information in multiple formats",
       "C": "Communicate information in real time",
-      "D": "Provide information only when solicited Dåp ån: BC"
+      "D": "Provide information only when solicited"
     },
     "correctAnswer": "BC",
     "explanation": "Khi truyền thông rủi ro đạo đức trong nội bộ tổ chức, cần phổ biến thông tin dưới nhiều định dạng khác nhau (B) để phù hợp nhiều nhóm đối tượng và cập nhật theo thời gian thực (C) nhằm xử lý rủi ro kịp thời thay vì thụ động chờ được hỏi.",
@@ -13821,7 +13821,7 @@
       "A": "Using a single communication channel",
       "B": "Considering diverse cultural and accessibility needs",
       "C": "Focusing only on majority perspectives",
-      "D": "Standardizing all messages Dép ån: B"
+      "D": "Standardizing all messages"
     },
     "correctAnswer": "B",
     "explanation": "Truyền thông hòa nhập (inclusive communication) đòi hỏi phải cân nhắc sự đa dạng về văn hóa và nhu cầu tiếp cận (accessibility) của nhiều nhóm người dùng khác nhau, tránh áp đặt một kênh hay một chuẩn duy nhất cho số đông.",
@@ -13836,7 +13836,7 @@
       "A": "Pure technical expertise",
       "B": "Ability to translate bebueen technical and ethical domains",
       "C": "Legal knowledge only",
-      "D": "Financial analysis skills D6p ån: B"
+      "D": "Financial analysis skills"
     },
     "correctAnswer": "B",
     "explanation": "Kỹ năng giá trị nhất của chuyên gia đạo đức công nghệ là khả năng kết nối và chuyển dịch ngôn ngữ giữa lĩnh vực kỹ thuật và lĩnh vực đạo đức (B), giúp kỹ sư và lãnh đạo hiểu rõ tác động đạo đức của các quyết định kỹ thuật.",
@@ -13851,7 +13851,7 @@
       "A": "Business impact assessment",
       "B": "Lessons learned report",
       "C": "Vulnerability audit",
-      "D": "Business continuity plan Dåp ån: B"
+      "D": "Business continuity plan"
     },
     "correctAnswer": "B",
     "explanation": "Báo cáo bài học kinh nghiệm (Lessons learned report - B) là quy trình phù hợp nhất để tổ chức tự rà soát, đặt câu hỏi và rút kinh nghiệm về các vấn đề kiểm soát chất lượng đã phát sinh trong quá trình triển khai dự án hoặc vận hành.",
@@ -13866,7 +13866,7 @@
       "A": "K-means clustering",
       "B": "Linear Regression",
       "C": "Support Vector Machine",
-      "D": "Decision Tree Dép ån: A"
+      "D": "Decision Tree"
     },
     "correctAnswer": "A",
     "explanation": "K-means clustering (A) là thuật toán học không giám sát (unsupervised learning) điển hình dùng để phân cụm và tìm kiếm quy luật trong tập dữ liệu lớn chưa được gán nhãn trước, khác với Linear Regression, SVM hay Decision Tree.",
@@ -13881,7 +13881,7 @@
       "A": "the predicted result was negative, and the actual result was negative",
       "B": "the predicted result was negative, and the actual result was positive",
       "C": "the predicted result was positive, and the actual result was positive",
-      "D": "the predicted result was positive, and the actual result was negative D6p ån: C"
+      "D": "the predicted result was positive, and the actual result was negative"
     },
     "correctAnswer": "C",
     "explanation": "Trong ma trận nhầm lẫn của mô hình dự đoán, Dương tính thật (True Positive - C) xảy ra khi mô hình dự đoán kết quả là dương tính và kết quả thực tế cũng đúng là dương tính.",
@@ -13896,7 +13896,7 @@
       "A": "A basic algorithm has a set amount of choices to optimize for, while a complex algorithm is given the freedom to find its own model",
       "B": "A basic algorithm cannot use computer vision, while a complex algorithm can",
       "C": "A basic algorithm cannot process more than 5 steps in a function, while a complex algorithm can process up to 15",
-      "D": "A basic algorithm can handle simple inputs like numbers, while a complex algorithm can handle complex inputs like pictures D6p ån: A"
+      "D": "A basic algorithm can handle simple inputs like numbers, while a complex algorithm can handle complex inputs like pictures"
     },
     "correctAnswer": "A",
     "explanation": "Thuật toán học cơ bản chỉ tối ưu hóa trên một tập lựa chọn hoặc tham số cố định cho trước, trong khi thuật toán học phức tạp được trao quyền tự do tìm kiếm và tự xây dựng cấu trúc mô hình phù hợp với dữ liệu (A).",
@@ -13911,7 +13911,7 @@
       "A": "Narrow AI",
       "B": "General AI",
       "C": "Superintelligence",
-      "D": "Basic AI Dép 6n: C"
+      "D": "Basic AI"
     },
     "correctAnswer": "C",
     "explanation": "Khả năng dự đoán chính xác từng cá nhân sẽ mắc một dịch bệnh hoàn toàn mới trước khi ca bệnh đầu tiên xuất hiện vượt xa năng lực trí tuệ con người, thuộc về Siêu trí tuệ nhân tạo (Superintelligence - C).",
@@ -13926,7 +13926,7 @@
       "A": "A model used by a lab wrongly predicts a person will not be able to pay their credit card",
       "B": "A model used by a lab indicates a person is in danger",
       "C": "A model used by a bank wrongly predicts a person will not be able to pay off a loan",
-      "D": "A model used by a bank accurately predicts a person will not be able to pay off a loan D6p ån: C"
+      "D": "A model used by a bank accurately predicts a person will not be able to pay off a loan"
     },
     "correctAnswer": "C",
     "explanation": "Hệ quả tiêu cực trong thực tế của mô hình dự đoán là khi ngân hàng sử dụng mô hình nhưng dự đoán sai rằng một khách hàng không có khả năng trả nợ vay (C), khiến người đó bị từ chối tín dụng một cách bất công.",
@@ -13941,7 +13941,7 @@
       "A": "Beneficence refers to \"do only good\" and non-maleficence refers to \"do no harm.\"",
       "B": "Beneficence is a less imponant goal for the field of AI than non-maleficence.",
       "C": "Beneficence and non-maleficence are quite similar and often interchangeable.",
-      "D": "Non-maleficence refers only to malevolent artificial general intelligence (AGI), while beneficence can refer to any \"good\" emerging technology Dåp 6n: A"
+      "D": "Non-maleficence refers only to malevolent artificial general intelligence (AGI), while beneficence can refer to any \"good\" emerging technology"
     },
     "correctAnswer": "A",
     "explanation": "Trong đạo đức AI, nguyên tắc Làm điều thiện (Beneficence) hướng tới việc mang lại lợi ích và làm điều tốt, còn nguyên tắc Không gây hại (Non-maleficence) yêu cầu tránh gây ra tổn hại cho con người và xã hội (A).",
@@ -13956,7 +13956,7 @@
       "A": "When a model is deployed, but researchers are unable to figure out why it's making decisions",
       "B": "The problem created when researchers don't create accurate attributes for a model",
       "C": "The issue of not having enough data to accurately train a model",
-      "D": "When a model cannot accurately judge shape or color of objects due to missing data D6p ån: A"
+      "D": "When a model cannot accurately judge shape or color of objects due to missing data"
     },
     "correctAnswer": "A",
     "explanation": "Vấn đề hộp đen (Black box problem) trong AI xảy ra khi mô hình đã được triển khai nhưng nhà nghiên cứu không thể lý giải hoặc truy ngược được vì sao mô hình lại đưa ra quyết định như vậy (A).",
@@ -13971,7 +13971,7 @@
       "A": "being unsure about the morals of the research team",
       "B": "lack of explainability and what a model is actually looking at to make it's prediction",
       "C": "facing unknown empirical data with an incomplete dataset",
-      "D": "an uncertainty of how the data is gathered D6p ån: C"
+      "D": "an uncertainty of how the data is gathered"
     },
     "correctAnswer": "C",
     "explanation": "\"Unknown unknowns\" (những điều chưa biết mà ta cũng không biết mình thiếu) đề cập đến tình huống mô hình phải đối mặt với dữ liệu thực nghiệm chưa từng biết trong khi tập dữ liệu huấn luyện chưa đầy đủ (C).",
@@ -13986,7 +13986,7 @@
       "A": "All emerging technologies require ethical consideration",
       "B": "Only artificial intelligence",
       "C": "Only biotechnology",
-      "D": "Only robotics D6p ån: A"
+      "D": "Only robotics"
     },
     "correctAnswer": "A",
     "explanation": "Không chỉ riêng AI, công nghệ sinh học hay robot, mà tất cả các công nghệ mới nổi đều có khả năng tác động sâu rộng đến con người và xã hội nên đều cần được xem xét về mặt đạo đức (A).",
@@ -13998,12 +13998,12 @@
     "questionNumber": 34,
     "question": "If you are doing an analysis of data to determine which of several small businesses you should purchase to gain the maximum benefit to your overall company finances, what type of analysis are you doing? Descriptive",
     "options": {
-      "A": "Prescriptive",
-      "B": "Predictive",
-      "C": "Cumulative",
-      "D": "Dép 6n: B"
+      "A": "Descriptive",
+      "B": "Prescriptive",
+      "C": "Predictive",
+      "D": "Cumulative"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "explanation": "Phân tích dữ liệu để đề xuất lựa chọn phương án hành động tối ưu nhất (nên mua doanh nghiệp nhỏ nào để tối đa hóa lợi ích tài chính) chính là Phân tích đề xuất (Prescriptive analytics - A, lưu ý phương án Descriptive bị gộp vào câu hỏi).",
     "image": "ITE302c - SU26 - FE/ITE302c SU26 FE_034.webp"
   },
@@ -14016,7 +14016,7 @@
       "A": "The challenge of understanding the inner workings of opaque systems",
       "B": "Not being able to know how something crashed or failed",
       "C": "Machine intelligence making something illusory, like pulling a rabbit from a hat",
-      "D": "A dangerous machine intelligence put in a digital prison D6p ån: A"
+      "D": "A dangerous machine intelligence put in a digital prison"
     },
     "correctAnswer": "A",
     "explanation": "Vấn đề hộp đen trong AI được định nghĩa là thách thức trong việc hiểu được cơ chế hoạt động bên trong của các hệ thống thiếu minh bạch (opaque systems - A).",
@@ -14031,7 +14031,7 @@
       "A": "To specify the type of algorithm the model should use and make sure the data is cleaned/formatted",
       "B": "To adjust the model based on a subset of data, optimizing for a lower error rate",
       "C": "To use the model in real-world scenarios, monitoring performance",
-      "D": "To adjust training methods from backpropagation to supervised learning to see how that affects outputs D6p 6n: B"
+      "D": "To adjust training methods from backpropagation to supervised learning to see how that affects outputs"
     },
     "correctAnswer": "B",
     "explanation": "Mục tiêu của giai đoạn huấn luyện (training phase) khi xây dựng mô hình dự đoán là tinh chỉnh các tham số của mô hình trên tập dữ liệu huấn luyện để tối ưu hóa và giảm thiểu tỷ lệ sai số (B).",
@@ -14046,7 +14046,7 @@
       "A": "The moral agent acts in a morally correct manner-",
       "B": "The moral agent can be held responsible for their actions.",
       "C": "The moral agent follows a deontological code of ethics. Lil",
-      "D": "The moral agent is capable of determining right and wrong. D6p ån: BD"
+      "D": "The moral agent is capable of determining right and wrong."
     },
     "correctAnswer": "BD",
     "explanation": "Khi một chủ thể được xem là có tư cách tác nhân đạo đức (moral agency), điều đó đồng nghĩa chủ thể đó có khả năng phân biệt đúng sai (D) và có thể phải chịu trách nhiệm đạo đức đối với hành động của mình (B).",
@@ -14061,7 +14061,7 @@
       "A": "Visual contracts enhance clarity and ensure mutual understanding by using diagrams and visual aids",
       "B": "Visual contracts decrease legal enforceability but simplify the drafting process",
       "C": "Visual contracts eliminate the need for written agreements",
-      "D": "Visual contracts increase complexity, making them suitable only for advanced negotiations D6p ån: A"
+      "D": "Visual contracts increase complexity, making them suitable only for advanced negotiations"
     },
     "correctAnswer": "A",
     "explanation": "Hợp đồng trực quan (visual contracts) sử dụng sơ đồ và hình ảnh minh họa giúp tăng cường sự rõ ràng, giảm hiểu nhầm và đảm bảo các bên cùng hiểu đúng nội dung thỏa thuận khi thực thi (A).",
@@ -14076,7 +14076,7 @@
       "A": "Weapon systems can limit human autonomy as humans may not have decision-making capability or understand the decision making",
       "B": "AI systems might impact certain vulnerable groups such as the elderly and children differently than the rest of the population, which could limit those groups' autonomy.",
       "C": "AI systems can assist individuals with automated, repetitive, or dangerous tasks.",
-      "D": "AI systems can perform tasks that humans cannot, such as processing millions of data records in a matter of seconds Dép 6n: AB LEsxam"
+      "D": "AI systems can perform tasks that humans cannot, such as processing millions of data records in a matter of seconds"
     },
     "correctAnswer": "AB",
     "explanation": "AI có thể hạn chế quyền tự chủ của con người khi các hệ thống vũ khí tự động tước đi khả năng hoặc sự thấu hiểu trong việc ra quyết định của con người (A) và khi hệ thống tác động bất bình đẳng lên các nhóm yếu thế như người già, trẻ em (B).",
@@ -14091,7 +14091,7 @@
       "A": "Learning algorithms are costly to run, which drives up prices for consumer services",
       "B": "Learning algorithms require large amounts of computing power, which is bad for the environment",
       "C": "Learning algorithms require large datasets, which means storing identifying information about users",
-      "D": "Learning algorithms require govemment regulation, which is bad for software developers D6p ån: C"
+      "D": "Learning algorithms require govemment regulation, which is bad for software developers"
     },
     "correctAnswer": "C",
     "explanation": "Tác dụng phụ gây ra tình huống tiến thoái lưỡng nan về đạo đức đối với người dùng là các thuật toán học máy cần tập dữ liệu khổng lồ, đồng nghĩa với việc thu thập và lưu trữ thông tin nhận dạng cá nhân của người dùng (C), đe dọa quyền riêng tư.",
@@ -14106,7 +14106,7 @@
       "A": "equality of true outcomes",
       "B": "equality of false negatives",
       "C": "equality of training data",
-      "D": "equality of prediction bias D6p ån: B"
+      "D": "equality of prediction bias"
     },
     "correctAnswer": "B",
     "explanation": "Một mô hình cân bằng số lượng sai sót giữa các nhóm con để giảm thiểu tác hại (như bỏ sót những trường hợp cần được hỗ trợ/cảnh báo) đang áp dụng tiêu chí công bằng dựa trên sự bình đẳng về âm tính giả (equality of false negatives - B).",
@@ -14121,7 +14121,7 @@
       "A": "Focus on cultural values only",
       "B": "Maximizing overall happiness",
       "C": "Punishing immoral actions",
-      "D": "Avoiding all risks D6p ån: B"
+      "D": "Avoiding all risks"
     },
     "correctAnswer": "B",
     "explanation": "Đặc trưng cốt lõi của thuyết vị lợi (utilitarianism) trong đạo đức học là đánh giá tính đúng đắn của hành động dựa trên hệ quả nhằm tối đa hóa hạnh phúc và lợi ích chung cho số đông (B).",
@@ -14136,7 +14136,7 @@
       "A": "Reduced time to deployment",
       "B": "Avoidance of reputational damage",
       "C": "Long-term cost savings due to avoiding fines",
-      "D": "Reduced costs of development Dép 6n: BC :Ekam"
+      "D": "Reduced costs of development"
     },
     "correctAnswer": "BC",
     "explanation": "Hai lập luận hợp lý ủng hộ tổ chức duy trì tuân thủ quy định là tránh được tổn hại về uy tín thương hiệu (B) và tiết kiệm chi phí dài hạn nhờ tránh các khoản tiền phạt pháp lý nặng nề (C).",
@@ -14151,7 +14151,7 @@
       "A": "Organizations write algorithms with fewer biases, which leads to fairer outcomes.",
       "B": "By acting virtuous, the public respects Big Tech more and more.",
       "C": "Better classes of customers lead to richer and more refined data for algorithmic systems.",
-      "D": "Data-driven algorithms improve solutions, leading to new customers, and better data- D6p ån: D"
+      "D": "Data-driven algorithms improve solutions, leading to new customers, and better data-"
     },
     "correctAnswer": "D",
     "explanation": "\"Vòng tròn thuận lợi\" (virtuous cycle) mang lại lợi thế cho các tập đoàn công nghệ lớn vận hành theo cơ chế: thuật toán dựa trên dữ liệu giúp cải thiện sản phẩm/giải pháp, từ đó thu hút thêm người dùng mới và lại tạo ra nguồn dữ liệu dồi dào, tốt hơn (D).",
@@ -14163,10 +14163,10 @@
     "questionNumber": 45,
     "question": "Which framework emphasizes inclusive and responsible development of AIO Montreal Declaration",
     "options": {
-      "A": "GDPR",
-      "B": "ISO 9001",
-      "C": "HIPAA",
-      "D": "Dép ån: A"
+      "A": "Montreal Declaration",
+      "B": "GDPR",
+      "C": "ISO 9001",
+      "D": "HIPAA"
     },
     "correctAnswer": "A",
     "explanation": "Khung gốc nhấn mạnh phát triển AI có trách nhiệm và bao trùm là Montreal Declaration (bị lỗi OCR gộp vào cuối câu hỏi). Trong các lựa chọn còn lại ở danh sách đáp án, GDPR (A) là khung pháp lý quản trị dữ liệu và quyền liên quan đến ra quyết định tự động gần nhất với bảo vệ quyền trong hệ thống dữ liệu/AI.",
@@ -14181,7 +14181,7 @@
       "A": "They can lead to unfair and discriminatory outcomes",
       "B": "They enhance the precision and accuracy of decisions",
       "C": "They ensure all stakeholders are considered equally",
-      "D": "They guarantee privacy and security in all data processes D6p ån: A"
+      "D": "They guarantee privacy and security in all data processes"
     },
     "correctAnswer": "A",
     "explanation": "Thuật toán chứa thiên kiến (biased algorithms) khi được dùng để ra quyết định sẽ khuếch đại sự bất bình đẳng và dẫn đến các kết quả thiếu công bằng, mang tính phân biệt đối xử đối với các nhóm người dùng (A).",
@@ -14196,7 +14196,7 @@
       "A": "It helps uphold freedom of expression for everyone and doesn't give anyone special rights.",
       "B": "It prevents the spread of disinformation that can cause harm to vulnerable populations.",
       "C": "It prevents the development of monopolies in terms of content creators.",
-      "D": "It creates adequate incentives for everyone to share their opinions. D6p ån: B"
+      "D": "It creates adequate incentives for everyone to share their opinions."
     },
     "correctAnswer": "B",
     "explanation": "Lập luận quan trọng nhất ủng hộ việc kiểm duyệt nội dung trên nền tảng trực tuyến là ngăn chặn sự lan truyền của thông tin sai lệch (disinformation) có thể gây tổn hại nghiêm trọng cho các nhóm dân cư dễ bị tổn thương (B).",
@@ -14211,7 +14211,7 @@
       "A": "creating separate decision thresholds for each group",
       "B": "remove that group from the dataset",
       "C": "balance the error rate by prioritizing the other group",
-      "D": "Add the inflation to the other data D6p ån: A"
+      "D": "Add the inflation to the other data"
     },
     "correctAnswer": "A",
     "explanation": "Khi biết điểm đánh giá mức độ xứng đáng của một nhóm bị thổi phồng giả tạo do thiên kiến đo lường, một giải pháp kỹ thuật để đảm bảo công bằng là thiết lập ngưỡng quyết định riêng biệt cho từng nhóm (A) thay vì xóa nhóm đó khỏi dữ liệu.",
@@ -14226,7 +14226,7 @@
       "A": "To promote marketing goals",
       "B": "To embed ethical principles from the start",
       "C": "To allow faster deployment",
-      "D": "To bypass legal requirements Dép ån: B"
+      "D": "To bypass legal requirements"
     },
     "correctAnswer": "B",
     "explanation": "Mục đích của phương pháp đạo đức ngay từ khâu thiết kế (ethics-by-design) là tích hợp các nguyên tắc đạo đức ngay từ giai đoạn đầu xây dựng hệ thống công nghệ (B), thay vì vá lỗi sau khi sản phẩm đã triển khai.",
@@ -14241,7 +14241,7 @@
       "A": "Privacy",
       "B": "Accountability",
       "C": "Explainability",
-      "D": "Bias Dép ån: AB"
+      "D": "Bias"
     },
     "correctAnswer": "AB",
     "explanation": "Trong tình huống khẩn cấp như triển khai giải pháp truy vết tiếp xúc mùa dịch, hai yếu tố đạo đức cần ưu tiên hàng đầu là Quyền riêng tư (Privacy - A) để bảo vệ dữ liệu nhạy cảm của người dân và Trách nhiệm giải trình (Accountability - B) để kiểm soát việc sử dụng dữ liệu.",
@@ -14256,7 +14256,7 @@
       "A": "It allows you to capture the evolving nature of the ethical nsks of the product or service that you are developing.",
       "B": "It signals that you care about ethics to internal and external stakeholders.",
       "C": "It reinforces the presence of the code of ethics in the minds of the employees",
-      "D": "It is a fiduciary and regulatory responsibility for the organization to do so. Dép ån: A"
+      "D": "It is a fiduciary and regulatory responsibility for the organization to do so."
     },
     "correctAnswer": "A",
     "explanation": "Lý do cần cập nhật định kỳ tài liệu quy tắc đạo đức (code of ethics) là để nắm bắt kịp thời bản chất luôn biến đổi của các rủi ro đạo đức gắn với sản phẩm hoặc dịch vụ đang phát triển (A).",
@@ -14271,7 +14271,7 @@
       "A": "No, because an open door policy is the opposite of employee voice.",
       "B": "Yes, because both allow employees to speak up.",
       "C": "Yes, because an open door policy is essential for employee voice.",
-      "D": "No, because an open door policy does not ensure employees feel heard. D6p ån: D"
+      "D": "No, because an open door policy does not ensure employees feel heard."
     },
     "correctAnswer": "D",
     "explanation": "Chính sách cửa mở (open door policy) không đồng nghĩa với việc đảm bảo tiếng nói của nhân viên (employee voice), vì việc lãnh đạo mở cửa không đảm bảo nhân viên thực sự cảm thấy an toàn và được lắng nghe (D).",
@@ -14286,7 +14286,7 @@
       "A": "It helps internal stakeholders justify the release of new product features or service upgrades.",
       "B": "It helps maintain alignment of the policies with the cultural and contextual values of the organization's employees",
       "C": "It helps maintain alignment with the emergent risks and changing ethical posture of the products and services of the organization.",
-      "D": "It helps demonstrate to senior management that work is being done on the internal and external ethics policies D6p ån: C"
+      "D": "It helps demonstrate to senior management that work is being done on the internal and external ethics policies"
     },
     "correctAnswer": "C",
     "explanation": "Việc liên tục rà soát và làm mới các chính sách đạo đức nội bộ lẫn bên ngoài rất quan trọng vì giúp duy trì sự phù hợp của chính sách với các rủi ro mới nổi và trạng thái đạo đức thay đổi của sản phẩm, dịch vụ (C).",
@@ -14301,7 +14301,7 @@
       "A": "Establishing a policy committee",
       "B": "Regular compliance checks",
       "C": "Creating a rewards system",
-      "D": "Hosting annual policy workshops D6p ån: B"
+      "D": "Hosting annual policy workshops"
     },
     "correctAnswer": "B",
     "explanation": "Một bước then chốt để giám sát hiệu quả các chính sách đạo đức trong tổ chức là thực hiện kiểm tra tuân thủ định kỳ (Regular compliance checks - B) nhằm phát hiện sớm sai lệch và đảm bảo thực thi nhất quán.",
@@ -14316,7 +14316,7 @@
       "A": "A collective term used to describe how employees are able to voice their concerns to facilitate change in their organization-",
       "B": "A collective term for all approaches to prepare, support, and help individuals, teams, and organizations in fostering an ethical organizational culture.",
       "C": "A collective term for all approaches to prepare, support, and help individuals, teams, and organizations in making organizational change",
-      "D": "A collective term used to explain how organizations facilitate change in a product after receiving negative feedback- Dép ån: C"
+      "D": "A collective term used to explain how organizations facilitate change in a product after receiving negative feedback-"
     },
     "correctAnswer": "C",
     "explanation": "Quản trị sự thay đổi (Change management) là thuật ngữ chung chỉ tất cả các phương pháp chuẩn bị, hỗ trợ và giúp đỡ cá nhân, nhóm và tổ chức thực hiện thành công quá trình chuyển đổi trong tổ chức (C).",
@@ -14328,12 +14328,12 @@
     "questionNumber": 56,
     "question": "Which of the following principle sets are important for the creation of open data that is widely utilizedO A ISO 27017",
     "options": {
-      "A": "FAIR",
-      "B": "ISO 27001",
-      "C": "FATE",
-      "D": "Dép ån: B"
+      "A": "ISO 27017",
+      "B": "FAIR",
+      "C": "ISO 27001",
+      "D": "FATE"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "explanation": "Bộ nguyên tắc FAIR (Findable, Accessible, Interoperable, Reusable - Có thể tìm thấy, truy cập, tương tác và tái sử dụng) đóng vai trò nền tảng để tạo dữ liệu mở được sử dụng rộng rãi (A; lưu ý phương án ISO 27017 bị lỗi OCR dính vào câu hỏi).",
     "image": "ITE302c - SU26 - FE/ITE302c SU26 FE_056.webp"
   },
@@ -14346,7 +14346,7 @@
       "A": "To create a fast transition through training.",
       "B": "To create a management transition",
       "C": "To create a smooth transition",
-      "D": "To create a slow transition through training. D6p ån: C"
+      "D": "To create a slow transition through training."
     },
     "correctAnswer": "C",
     "explanation": "Trong việc xây dựng văn hóa tổ chức có đạo đức, mục đích của quản trị sự thay đổi là tạo ra một quá trình chuyển đổi suôn sẻ, thuận lợi (smooth transition - C) giúp nhân sự thích nghi hiệu quả với các chuẩn mực mới.",
@@ -14361,7 +14361,7 @@
       "A": "To oversee ethical guidelines and ensure accountability",
       "B": "To maximize data usage for profit",
       "C": "To eliminate personal biases in decision-making",
-      "D": "To streamline organizational processes D6p ån: A"
+      "D": "To streamline organizational processes"
     },
     "correctAnswer": "A",
     "explanation": "Vai trò quan trọng của hội đồng đạo đức (ethics board) trong tổ chức vận hành dựa trên dữ liệu là giám sát việc thực thi các hướng dẫn đạo đức và đảm bảo trách nhiệm giải trình (A).",
@@ -14376,7 +14376,7 @@
       "A": "Implementing ethics training and effective sessions",
       "B": "Focusing solely on financial performance",
       "C": "Ignoring regional and diversity differences",
-      "D": "Minimizing leadership roles D6p ån: A"
+      "D": "Minimizing leadership roles"
     },
     "correctAnswer": "A",
     "explanation": "Chiến lược then chốt để xây dựng và duy trì văn hóa tổ chức có đạo đức là triển khai các chương trình đào tạo và các buổi tập huấn đạo đức hiệu quả cho nhân sự trong toàn tổ chức (A).",
@@ -14391,7 +14391,7 @@
       "A": "Withhold information",
       "B": "Reward blind obedience",
       "C": "Provide clear ethical guidance and discussion forums",
-      "D": "Focus only on financial KPIs D6p ån: C"
+      "D": "Focus only on financial KPIs"
     },
     "correctAnswer": "C",
     "explanation": "Lãnh đạo có thể khuyến khích việc ra quyết định có đạo đức trong nhóm bằng cách cung cấp hướng dẫn đạo đức rõ ràng và tạo diễn đàn thảo luận cởi mở về các tình huống đạo đức (C).",
