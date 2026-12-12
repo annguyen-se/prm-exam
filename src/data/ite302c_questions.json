@@ -13964,7 +13964,7 @@
       "C": "facing unknown empirical data with an incomplete dataset",
       "D": "an uncertainty of how the data is gathered"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "explanation": "\"Unknown unknowns\" (những điều chưa biết mà ta cũng không biết mình thiếu) đề cập đến tình huống mô hình phải đối mặt với dữ liệu thực nghiệm chưa từng biết trong khi tập dữ liệu huấn luyện chưa đầy đủ (C).",
     "image": "ITE302c - SU26 - FE/ITE302c SU26 FE_032.webp"
   },
