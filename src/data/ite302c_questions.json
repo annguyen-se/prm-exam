@@ -3915,7 +3915,7 @@
     "id": "ite302c___sp24___fe___re_022",
     "exam": "ITE302c - SP24 - FE - RE",
     "questionNumber": 22,
-    "question": "Which of the following is a notable aspect of the Personal Information Protection and Electronic Documents Act (PIPEDA) when compared to similar laws and regulations? (Choose 1 answer)",
+    "question": "Which of the following is a notable aspect of the Personal Information Protection and Electronic Documents Act (PIPEDA) when compared to similar laws and regulations?",
     "options": {
       "A": "Its exclusive focus on a single domain rather than a breadth of domains",
       "B": "The early date of its inauguration",
@@ -4035,7 +4035,7 @@
     "id": "ite302c___sp24___fe___re_030",
     "exam": "ITE302c - SP24 - FE - RE",
     "questionNumber": 30,
-    "question": "Which of the following is a reason to engage external stakeholders during the development of internal and external ethics policies ? (Choose 1 answer)",
+    "question": "Which of the following is a reason to engage external stakeholders during the development of internal and external ethics policies ?",
     "options": {
       "A": "It can be used as an opportunity to demonstrate your ethical standpoints with both internal and external stakeholders.",
       "B": "It helps to reinforce the cultural and contextual values of the employees by getting extemal validation.",
@@ -4095,7 +4095,7 @@
     "id": "ite302c___sp24___fe___re_034",
     "exam": "ITE302c - SP24 - FE - RE",
     "questionNumber": 34,
-    "question": "Which of the following statements accurately describes the philosophical concept of predeterminism? (Choose 1 answer)",
+    "question": "Which of the following statements accurately describes the philosophical concept of predeterminism?",
     "options": {
       "A": "AI future events are determined by preceding events, as In a chain, but human beings may still be able to interfere with this chain of events",
       "B": "All events, past, present, and future, are determined in advance",
@@ -4125,7 +4125,7 @@
     "id": "ite302c___sp24___fe___re_036",
     "exam": "ITE302c - SP24 - FE - RE",
     "questionNumber": 36,
-    "question": "What are the duties of an ethics board for data-driven technology organizations0 (Choose 1 answer)",
+    "question": "What are the duties of an ethics board for data-driven technology organizations",
     "options": {
       "A": "Response to rapid changes in the field, investigating the ethical implications.",
       "B": "Develop resources to be used in ethical decision-making processes.",
@@ -4155,7 +4155,7 @@
     "id": "ite302c___sp24___fe___re_038",
     "exam": "ITE302c - SP24 - FE - RE",
     "questionNumber": 38,
-    "question": "Our goals for building an ethical predictive model include making sure the results are (Choose 1 answer)",
+    "question": "Our goals for building an ethical predictive model include making sure the results are",
     "options": {
       "A": "precise, explainable, predictable",
       "B": "accurate, precise, fair",
@@ -4170,7 +4170,7 @@
     "id": "ite302c___sp24___fe___re_039",
     "exam": "ITE302c - SP24 - FE - RE",
     "questionNumber": 39,
-    "question": "What can be learned from a predictive model should not change if the _________ is either included or excluded in the training set (Choose 1 answer)",
+    "question": "What can be learned from a predictive model should not change if the _________ is either included or excluded in the training set",
     "options": {
       "A": "dataset filter",
       "B": "biased dataset",
@@ -4275,7 +4275,7 @@
     "id": "ite302c___sp24___fe___re_046",
     "exam": "ITE302c - SP24 - FE - RE",
     "questionNumber": 46,
-    "question": "Once a dataset has been cleaned, which accuracy guideline ensures your model is looking at the problem correctly? (Choose 1 answer)",
+    "question": "Once a dataset has been cleaned, which accuracy guideline ensures your model is looking at the problem correctly?",
     "options": {
       "A": "Objective summarization",
       "B": "Domain expertise",
@@ -4305,7 +4305,7 @@
     "id": "ite302c___sp24___fe___re_048",
     "exam": "ITE302c - SP24 - FE - RE",
     "questionNumber": 48,
-    "question": "Ethical models are _________ (Choose 1 answer)",
+    "question": "Ethical models are",
     "options": {
       "A": "precise, explainable, and private",
       "B": "accurate, methodical, and fair",
@@ -4335,7 +4335,7 @@
     "id": "ite302c___sp24___fe___re_050",
     "exam": "ITE302c - SP24 - FE - RE",
     "questionNumber": 50,
-    "question": "Which of the following is a recommended security practice for machine learning datasets? (Choose 1 answer)",
+    "question": "Which of the following is a recommended security practice for machine learning datasets?",
     "options": {
       "A": "Ensure your team is full of different perspectives",
       "B": "Enact a sound data governance structure",
@@ -4350,7 +4350,7 @@
     "id": "ite302c___sp24___fe___re_051",
     "exam": "ITE302c - SP24 - FE - RE",
     "questionNumber": 51,
-    "question": "GDPR states that \"Personal data shall be adequate, relevant and purposes for which they are processed.\" (Choose 1 answer)",
+    "question": "GDPR states that \"Personal data shall be adequate, relevant and purposes for which they are processed.\"",
     "options": {
       "A": "thoroughly vetted",
       "B": "not excessive",
@@ -4365,7 +4365,7 @@
     "id": "ite302c___sp24___fe___re_052",
     "exam": "ITE302c - SP24 - FE - RE",
     "questionNumber": 52,
-    "question": "Which of the following presents the most important argument for why we need to consider the impact of AI on labor in the design, development, and deployment of data-driven technology? (Choose 1 answer)",
+    "question": "Which of the following presents the most important argument for why we need to consider the impact of AI on labor in the design, development, and deployment of data-driven technology?",
     "options": {
       "A": "There is still a need for human workers in human-in-the-loop mechanisms.",
       "B": "The organization would like to avoid having to deal with union concerns.",
@@ -4380,7 +4380,7 @@
     "id": "ite302c___sp24___fe___re_053",
     "exam": "ITE302c - SP24 - FE - RE",
     "questionNumber": 53,
-    "question": "What is the black box problem? (Choose 1 answer)",
+    "question": "What is the black box problem?",
     "options": {
       "A": "When a model is deployed, but researchers are unable to figure out why its making decisions",
       "B": "The problem created when researchers don't create accurate attributes for a model",
@@ -4425,7 +4425,7 @@
     "id": "ite302c___sp24___fe___re_056",
     "exam": "ITE302c - SP24 - FE - RE",
     "questionNumber": 56,
-    "question": "Which school of philosophical thought primarily advocates for a global moral code? (Choose 1 answer)",
+    "question": "Which school of philosophical thought primarily advocates for a global moral code?",
     "options": {
       "A": "Utilitarianism",
       "B": "Deontology",
@@ -4560,7 +4560,7 @@
     "id": "ite302c___sp24___fe_005",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 5,
-    "question": "There are 60 questions, and your progress Of answering is model can still be unfair even though it won't explicitly know which groups are being inputted into the system",
+    "question": "model can still be unfair even though it won't explicitly know which groups are being inputted into the system",
     "options": {
       "A": "biased training",
       "B": "blind attribute",
@@ -4575,12 +4575,12 @@
     "id": "ite302c___sp24___fe_006",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 6,
-    "question": "Why is it important to Include stakeholders from diverse areas of business when identifying risk? (Choose 1 answer)",
+    "question": "Why is it important to Include stakeholders from diverse areas of business when identifying risk?",
     "options": {
-      "A": "It is a legal requirement in many jurisdictions.",
-      "B": "It includes more perspectives, which can lead to better risk identification.",
-      "C": "It gives you an opportunity to identify people as risk.",
-      "D": "It gives you an opportunity to identify technology as risk."
+      "A": "It is e legal requirement in many jurisdictions",
+      "B": "It includes more perspectives, which can lead to better risk identification",
+      "C": "It give you an opportunity to identify people as risk.",
+      "D": "It you an opportunity to identify technology as risk."
     },
     "correctAnswer": "B",
     "explanation": "Việc thu hút các bên liên quan từ nhiều bộ phận khác nhau trong doanh nghiệp mang lại nhiều góc nhìn đa dạng, giúp nhận diện rủi ro toàn diện và chính xác hơn.",
@@ -4590,7 +4590,7 @@
     "id": "ite302c___sp24___fe_007",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 7,
-    "question": "Which of the following is the most important argument in favor of content moderation in online platforms? (Choose 1 answer)",
+    "question": "Which of the following is the most important argument in favor of content moderation in online platforms?",
     "options": {
       "A": "It helps uphold 'Si60-CAP of expression for everyone and doesn't give anyone special rights",
       "B": "It prevents the spread of disinformation that can cause harm to vulnerable populations.",
@@ -4605,7 +4605,7 @@
     "id": "ite302c___sp24___fe_008",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 8,
-    "question": "Your Vice President of Sales decides to add more sales representatives for the summer based on analyses of sales trends over the last five years. What level of information is she acting on? (Choose 1 answer)",
+    "question": "Your Vice President of Sales decides to add more sales representatives for the summer based on analyses of sales trends over the last five years. What level of information is she acting on?",
     "options": {
       "A": "Information",
       "B": "Knowledge",
@@ -4620,7 +4620,7 @@
     "id": "ite302c___sp24___fe_009",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 9,
-    "question": "Which of the following pnnctples are most commonly Cited in AI-based ethical frameworks? (Choose 1 answer)",
+    "question": "Which of the following pnnctples are most commonly Cited in AI-based ethical frameworks?",
     "options": {
       "A": "Transparency and explainability",
       "B": "Happiness and spiritual contentment",
@@ -4635,7 +4635,7 @@
     "id": "ite302c___sp24___fe_010",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 10,
-    "question": "To measure a predictive model's accuracy, you (Choose 1 answer)",
+    "question": "To measure a predictive model's accuracy, you",
     "options": {
       "A": "divide the number of predictions by the total dataset",
       "B": "measure the ratio of the model's error curve",
@@ -4650,12 +4650,12 @@
     "id": "ite302c___sp24___fe_011",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 11,
-    "question": "Which of the following describes change management? (Choose 1 answer)",
+    "question": "Which of the following describes change management?",
     "options": {
       "A": "A collective term used to describe how employees are able to voice their concerns to facilitate change in their organization.",
       "B": "A collective term for all approaches to prepare, support, and help individuals, teams, and organizations in fostering an ethical organizational culture.",
       "C": "A collective term for ali approaches to prepare, support, and help individuals, teams, and organizations in making organizational change",
-      "D": "A collective term used to explain how organizations facilitate change in a product after receiving negative feedback."
+      "D": "A collective term used to explain how organizations facilitate change in a product after receiving negative feedback_"
     },
     "correctAnswer": "C",
     "explanation": "Quản trị sự thay đổi (change management) là thuật ngữ chung chỉ mọi phương pháp nhằm chuẩn bị, hỗ trợ và giúp đỡ cá nhân, nhóm và tổ chức thực hiện sự thay đổi tổ chức.",
@@ -4665,7 +4665,7 @@
     "id": "ite302c___sp24___fe_012",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 12,
-    "question": "Which type of entity are the OECD Principles on Artificial Intelligence mostly geared towards? (Choose 1 answer)",
+    "question": "Which type of entity are the OECD Principles on Artificial Intelligence mostly geared towards?",
     "options": {
       "A": "Individuals",
       "B": "Municipal governments",
@@ -4680,7 +4680,7 @@
     "id": "ite302c___sp24___fe_013",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 13,
-    "question": "Which of the following is a technique used by the Python tool Alibi to produce a subset of features that will usually result in the same model prediction? (Choose 1 answer)",
+    "question": "Which of the following is a technique used by the Python tool Alibi to produce a subset of features that will usually result in the same model prediction?",
     "options": {
       "A": "Local Interpretable Model-Agnostic Explanations",
       "B": "Shapley value",
@@ -4695,7 +4695,7 @@
     "id": "ite302c___sp24___fe_014",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 14,
-    "question": "Which of the following are possible causes of the limited adoption of a code of ethics within an organization? (Select two.).",
+    "question": "Which of the following are possible causes of the limited adoption of a code of ethics within an organization? (Select two).",
     "options": {
       "A": "Comprehensive coverage of areas of concerns by the code of ethics",
       "B": "Lack of clarity in the code of ethics",
@@ -4715,7 +4715,7 @@
       "A": "No attempt is made towards genuine ethical action.",
       "B": "Superficial promises are replaced by genuine ethical action.",
       "C": "Genuine ethical action is used to wash over previous mistakes.",
-      "D": "Genuine ethical action gets replaced by superficial promises."
+      "D": "Genuine ethical action gets repiaced by superficial promises"
     },
     "correctAnswer": "D",
     "explanation": "Tẩy trắng đạo đức (ethics washing) mô tả tình trạng hành động đạo đức thực chất bị thay thế bằng những lời hứa hẹn hời hợt, mang tính hình thức hoặc đánh bóng tên tuổi.",
@@ -4725,7 +4725,7 @@
     "id": "ite302c___sp24___fe_016",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 16,
-    "question": "Pseudocode can best be defined as (Choose 1 answer)",
+    "question": "Pseudocode can best be defined as",
     "options": {
       "A": "an explainable version of code that is meant for humans, not computers",
       "B": "a Python library for machine learning",
@@ -4740,7 +4740,7 @@
     "id": "ite302c___sp24___fe_017",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 17,
-    "question": "Which of the following is an important action needed for the finalization of internal and external ethics policies before approval? (Choose 1 answer)",
+    "question": "Which of the following is an important action needed for the finalization of internal and external ethics policies before approval?",
     "options": {
       "A": "Discarding open issues to provide a clean slate for the next iteration of the policies",
       "B": "Documenting the assumptions and choices made in the drafting of the policies",
@@ -4755,7 +4755,7 @@
     "id": "ite302c___sp24___fe_018",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 18,
-    "question": "An unfair model will by nature (Choose 1 answer)",
+    "question": "An unfair model will by nature",
     "options": {
       "A": "optimize for making the fewest decisions",
       "B": "try to balance groups automatically",
@@ -4770,7 +4770,7 @@
     "id": "ite302c___sp24___fe_019",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 19,
-    "question": "Which of the following elements constitute PIP (Select two.)",
+    "question": "Which of the following elements constitute PIP (Select two)",
     "options": {
       "A": "Cookies and tokens",
       "B": "Passport numbers",
@@ -4785,7 +4785,7 @@
     "id": "ite302c___sp24___fe_020",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 20,
-    "question": "Which of the following, by itself, qualifies as personally identifiable information (PII)? (Choose 1 answer)",
+    "question": "Which of the following, by itself, qualifies as personally identifiable information (P\")?",
     "options": {
       "A": "System events added to a log",
       "B": "A user's home address",
@@ -4800,7 +4800,7 @@
     "id": "ite302c___sp24___fe_021",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 21,
-    "question": "There are 60 questions. and your progress Of answering is What is the primary advantage of radioactive data tracing over past techniques that modify input in order to determine whether or not that input was used in training? (Choose 1 answer)",
+    "question": "What is the primary advantage of radioactive data tracing over past techniques that modify input in order to determine whether or not that input was used in training?",
     "options": {
       "A": "Radioactive data tracing can be used to modify the label",
       "B": "Radioactive data tracing doesnt impact a model's performance.",
@@ -4815,7 +4815,7 @@
     "id": "ite302c___sp24___fe_022",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 22,
-    "question": "The nature of a predictive model may reveal (Choose 1 answer)",
+    "question": "The nature of a predictive model may reveal",
     "options": {
       "A": "the researchers behind it",
       "B": "the algorithm'S bias",
@@ -4830,7 +4830,7 @@
     "id": "ite302c___sp24___fe_023",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 23,
-    "question": "Why is it important to take a proactive approach to addressing liability issues? (Choose 1 answer)",
+    "question": "Why is it important to take a proactive approach to addressing liability issues?",
     "options": {
       "A": "The law often lags behind innovation.",
       "B": "The law is not always applied consistently",
@@ -4850,7 +4850,7 @@
       "A": "Discovering new information via inference",
       "B": "Analysing an individual's emotional stimulus and response patterns",
       "C": "Comparing multiple data points or sets",
-      "D": "Comparing people of different demographic groups Back Nen am."
+      "D": "Comparing people of different demographic groups"
     },
     "correctAnswer": "AC",
     "explanation": "Quá trình tương quan chéo dữ liệu (cross-correlation) gồm việc so sánh nhiều điểm dữ liệu hoặc tập dữ liệu khác nhau (C) để suy luận và khám phá ra thông tin mới (A).",
@@ -4860,7 +4860,7 @@
     "id": "ite302c___sp24___fe_025",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 25,
-    "question": "What is the purpose of change management in terms of creating an ethical organizational culture? (Choose 1 answer)",
+    "question": "What is the purpose of change management in terms of creating an ethical organizational culture?",
     "options": {
       "A": "To create a fast transition through training",
       "B": "To create a management transition.",
@@ -4875,7 +4875,7 @@
     "id": "ite302c___sp24___fe_026",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 26,
-    "question": "How could a board of ethics be an example of ethic washing? (Choose 1 answer)",
+    "question": "How could a board of ethics be an example of ethic washing?",
     "options": {
       "A": "If it has a wide vanety of stakeholders.",
       "B": "If it has a narrow' list of values to guide its decisions.",
@@ -4890,7 +4890,7 @@
     "id": "ite302c___sp24___fe_027",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 27,
-    "question": "One way to counter a potential adversarial algorithm is by (Choose 1 answer)",
+    "question": "One way to counter a potential adversarial algorithm is by",
     "options": {
       "A": "changing the datasets",
       "B": "improving model transparency",
@@ -4905,7 +4905,7 @@
     "id": "ite302c___sp24___fe_028",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 28,
-    "question": "A type of artificial intelligence that outperforms humans in some defined task IS known as (Choose 1 answer)",
+    "question": "A type of artificial intelligence that outperforms humans in some defined task IS known as",
     "options": {
       "A": "General AI",
       "B": "Narrow AI",
@@ -4935,7 +4935,7 @@
     "id": "ite302c___sp24___fe_030",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 30,
-    "question": "Which of the following types of bias emerges when the same data IS sampled over and over again, limiting a model's perspective? (Choose 1 answer)",
+    "question": "Which of the following types of bias emerges when the same data IS sampled over and over again, limiting a model's perspective?",
     "options": {
       "A": "Confirmation bias",
       "B": "Implicit bias",
@@ -4950,7 +4950,7 @@
     "id": "ite302c___sp24___fe_031",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 31,
-    "question": "What is ambient intelligence? (Choose 1 answer)",
+    "question": "What is ambient intelligence?",
     "options": {
       "A": "Linked IOT technology that collects and stores data about a home or office environment.",
       "B": "Linked IOT technology that conducts coven surveillance for the government on the people within its environment",
@@ -4965,7 +4965,7 @@
     "id": "ite302c___sp24___fe_032",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 32,
-    "question": "Why is corporate governance important when thinking about ethical considerations for the development of data-driven technologies? (Choose 1 answer)",
+    "question": "Why is corporate governance important when thinking about ethical considerations for the development of data-driven technologies?",
     "options": {
       "A": "It provides an accountability framework for stakeholders of the organization to prevent ethical violations.",
       "B": "It helps the organization showcase to its customers that it has ethical guidelines.",
@@ -4980,11 +4980,11 @@
     "id": "ite302c___sp24___fe_033",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 33,
-    "question": "Which of the following are likely benefits of having defined organizational policies? (Select two.)",
+    "question": "Which of the following are likely benefits of having defined organizational policies? (Select two)",
     "options": {
       "A": "It supports profitable research innovations and intellectual property",
       "B": "It supports accountability and makes it more explicit",
-      "C": "It supports consistency of behavior and unification of culture.",
+      "C": "It supports consistency of behavior and unification of culture_",
       "D": "It supports improved sales and marketing results."
     },
     "correctAnswer": "BC",
@@ -4995,7 +4995,7 @@
     "id": "ite302c___sp24___fe_034",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 34,
-    "question": "How do anonymized datasets fall short of their goal of being anonymous? (Choose 1 answer)",
+    "question": "How do anonymized datasets fall short of their goal of being anonymous?",
     "options": {
       "A": "Anonymized datasets can be re-idenwed by anyone holding the hash key",
       "B": "Anonymized datasets aren't actually anonymous because many of the data fields can identify a user",
@@ -5010,7 +5010,7 @@
     "id": "ite302c___sp24___fe_035",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 35,
-    "question": "Which of the following constitute external stakeholders in the context of a code of ethics? (Choose 1 answer)",
+    "question": "Which of the following constitute external stakeholders in the context of a code of ethics?",
     "options": {
       "A": "Business managers",
       "B": "Developers",
@@ -5025,7 +5025,7 @@
     "id": "ite302c___sp24___fe_036",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 36,
-    "question": "SSL, TLS, and SSH are all forms of.. (Choose 1 answer)",
+    "question": "SSL, TLS, and SSH are all forms of..",
     "options": {
       "A": "Computer forensics tools",
       "B": "Media codecs",
@@ -5040,7 +5040,7 @@
     "id": "ite302c___sp24___fe_037",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 37,
-    "question": "Which of the following is an adequate definition of a stakeholder? (Choose 1 answer)",
+    "question": "Which of the following is an adequate definition of a stakeholder?",
     "options": {
       "A": "All internal employees",
       "B": "All internal employees and external customers.",
@@ -5055,7 +5055,7 @@
     "id": "ite302c___sp24___fe_038",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 38,
-    "question": "HOY.' can AI uphold justice? (Choose 1 answer)",
+    "question": "How can AI uphold justice?",
     "options": {
       "A": "The more AI-based products being used in the justice system, the more justice can be upheld",
       "B": "AI systems can be designed from the start to help promote fairness and minimize bias.",
@@ -5070,7 +5070,7 @@
     "id": "ite302c___sp24___fe_039",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 39,
-    "question": "Which of the following is a best practice for incorporating diversity, equity, and inclusiveness in comm unication? (Choose 1 answer)",
+    "question": "Which of the following is a best practice for incorporating diversity, equity, and inclusiveness in comm unication?",
     "options": {
       "A": "Promote an organizational culture that embraces these values",
       "B": "Ensure multiple groups of people based on race, gender, etc., are communicating in different ways",
@@ -5099,7 +5099,7 @@
     "id": "ite302c___sp24___fe_041",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 41,
-    "question": "When building a predictive model, what IS the goal of the develop phase? (Choose 1 answer)",
+    "question": "When building a predictive model, what IS the goal of the develop phase?",
     "options": {
       "A": "To plug in 40% of your dataset, testing the moders accuracy",
       "B": "To get the model's error function belowr an acceptable percentage",
@@ -5129,7 +5129,7 @@
     "id": "ite302c___sp24___fe_043",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 43,
-    "question": "The Data minimization principle requires that you limit data collection to only what is (Choose 1 answer)",
+    "question": "The Data minimization principle requires that you limit data collection to only what is",
     "options": {
       "A": "necessary for differential privacy",
       "B": "optional for a chain of command",
@@ -5144,7 +5144,7 @@
     "id": "ite302c___sp24___fe_044",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 44,
-    "question": "Game theory states that outcomes that are best for (Choose 1 answer)",
+    "question": "Game theory states that outcomes that are best for",
     "options": {
       "A": "the dataset, the model",
       "B": "the group, the dataset",
@@ -5159,7 +5159,7 @@
     "id": "ite302c___sp24___fe_045",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 45,
-    "question": "The Children's Online Privacy Protection Act (COPPA) safeguards the privacy of which age group's personal information? (Choose 1 answer)",
+    "question": "The Children's Online Privacy Protection Act (COPPA) safeguards the privacy of which age group's personal information?",
     "options": {
       "A": "Anyone under 18 years old",
       "B": "Anyone under 13 years old",
@@ -5174,7 +5174,7 @@
     "id": "ite302c___sp24___fe_046",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 46,
-    "question": "Which of the following negative consequences is the direct result of failing to be truthful in cornmunicaung about a crisis? (Choose 1 answer)",
+    "question": "Which of the following negative consequences is the direct result of failing to be truthful in cornmunicaung about a crisis?",
     "options": {
       "A": "Discrimination",
       "B": "Security risk",
@@ -5189,7 +5189,7 @@
     "id": "ite302c___sp24___fe_047",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 47,
-    "question": "When building a predictive model, what is the goal of the training phase? (Choose 1 answer)",
+    "question": "When building a predictive model, what is the goal of the training phase?",
     "options": {
       "A": "To specify the gorithm the model should use and make sure the data is cleaned/formatted",
       "B": "To adjust the model based on a subset of data, optimizing for a lower error rate",
@@ -5204,7 +5204,7 @@
     "id": "ite302c___sp24___fe_048",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 48,
-    "question": "Which expression best characterizes what a company or organizational culture is? (Choose 1 answer)",
+    "question": "Which expression best characterizes what a company or organizational culture is?",
     "options": {
       "A": "\"This is how we want this done.\"",
       "B": "\"This is how things are done around here.\"",
@@ -5234,7 +5234,7 @@
     "id": "ite302c___sp24___fe_050",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 50,
-    "question": "A ______ model is preferred by businesses because they see less competition as a benefit",
+    "question": "A _____ model is preferred by businesses because they see less competition as a benefit",
     "options": {
       "A": "black box",
       "B": "precise",
@@ -5242,14 +5242,14 @@
       "D": "ethical"
     },
     "correctAnswer": "A",
-    "explanation": "Câu hỏi bị lỗi OCR tách phần đuôi câu thành lựa chọn A (\"A ___ model is preferred by businesses because they see less competition as a benefit\"). Mô hình hộp đen (black box) thường được doanh nghiệp ưa chuộng vì giúp giữ bí mật thuật toán, giảm cạnh tranh.",
+    "explanation": "Mô hình hộp đen (black box) thường được doanh nghiệp ưa chuộng vì giúp giữ bí mật thuật toán, giảm cạnh tranh (A).",
     "image": "ITE302c - SP24 - FE/ITE302c SP24 FE_050.webp"
   },
   {
     "id": "ite302c___sp24___fe_051",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 51,
-    "question": "When you deliver periodic statements about a crisis to the media, what should the first statement do? (Choose 1 answer)",
+    "question": "When you deliver periodic statements about a crisis to the media, what should the first statement do?",
     "options": {
       "A": "Provide in-depth details about the situation",
       "B": "Survey public opinion of the organization",
@@ -5279,7 +5279,7 @@
     "id": "ite302c___sp24___fe_053",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 53,
-    "question": "Which of the following can help mitigate unwillingness to accept feedback? (Choose 1 answer)",
+    "question": "Which of the following can help mitigate unwillingness to accept feedback?",
     "options": {
       "A": "Engage in cultural awareness and cultural sensitivity",
       "B": "Create and participate in a risk culture.",
@@ -5294,7 +5294,7 @@
     "id": "ite302c___sp24___fe_054",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 54,
-    "question": "Which of the following describes the purpose of a business impact assessment (BIA)? (Choose 1 answer)",
+    "question": "Which of the following describes the purpose of a business impact assessment (BIA)?",
     "options": {
       "A": "It helps you predict business interruptions and develop recovery strategies.",
       "B": "It helps you identify what risks you can accept or transfer to third party.",
@@ -5324,7 +5324,7 @@
     "id": "ite302c___sp24___fe_056",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 56,
-    "question": "Which of the following accurately describes the measures of central tendency in a normal distribution? (Choose 1 answer)",
+    "question": "Which of the following accurately describes the measures of central tendency in a normal distribution?",
     "options": {
       "A": "The mean is higher than both the median and mode.",
       "B": "The median is equal to the mode, and both are higher than the mean.",
@@ -5339,7 +5339,7 @@
     "id": "ite302c___sp24___fe_057",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 57,
-    "question": "You have collected social media posts with a specific hashtag for an analysis of the words used in the post. What kind of data is that? (Choose 1 answer)",
+    "question": "You have collected social media posts with a specific hashtag for an analysis of the words used in the post. What kind of data is that?",
     "options": {
       "A": "Unstructured",
       "B": "Structured",
@@ -5369,7 +5369,7 @@
     "id": "ite302c___sp24___fe_059",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 59,
-    "question": "Why is fair competition an important ethical consideration for data-driven technology businesses? (Choose 1 answer)",
+    "question": "Why is fair competition an important ethical consideration for data-driven technology businesses?",
     "options": {
       "A": "Fair competition prevents predatory pricing.",
       "B": "Fair competition builds user trust in technology as a whole-",
@@ -5384,7 +5384,7 @@
     "id": "ite302c___sp24___fe_060",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 60,
-    "question": "What's the difference between a basic and complex learning algorithm? (Choose 1 answer)",
+    "question": "What's the difference between a basic and complex learning algorithm?",
     "options": {
       "A": "A basic algorithm has a set amount of choices to optimize for, while a complex algorithm is given the freedom to find its own model",
       "B": "A basic algorithm cannot use computer vision, while a complex algorithm can",
@@ -13224,12 +13224,12 @@
     "questionNumber": 43,
     "question": "Which international standard provides guidelines for AI governance? A ISO 27001",
     "options": {
-      "A": "IEEE Standards",
-      "B": "ISO/IEC 42001",
-      "C": "HIPAA",
-      "D": ">xanh"
+      "A": "ISO 27001",
+      "B": "IEEE Standards",
+      "C": "ISO/IEC 42001",
+      "D": "HIPAA"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "explanation": "ISO/IEC 42001 là tiêu chuẩn quốc tế đầu tiên về hệ thống quản lý trí tuệ nhân tạo (AIMS), cung cấp các hướng dẫn toàn diện cho việc quản trị AI trong tổ chức.",
     "image": "ITE302c - SU26 - FE - RE/ITE302c SU26 FE RE_043.webp"
   },
@@ -13497,7 +13497,7 @@
       "A": "Discovering new information via inference",
       "B": "Analysing an individual's emotional stimulus and response patterns",
       "C": "Comparing multiple data points or sets",
-      "D": "Comparing people of different demographic groups D6p ån: AC"
+      "D": "Comparing people of different demographic groups"
     },
     "correctAnswer": "AC",
     "explanation": "Quá trình tương quan chéo dữ liệu (cross-correlation) bao gồm việc đối chiếu nhiều điểm dữ liệu hoặc tập dữ liệu khác nhau (C) nhằm suy luận và khám phá ra thông tin mới (A).",
@@ -13512,7 +13512,7 @@
       "A": "whyo",
       "B": "how?",
       "C": "wh00",
-      "D": "whatQ Dép ån: A"
+      "D": "whatQ"
     },
     "correctAnswer": "A",
     "explanation": "Khi áp dụng trong các hệ thống gợi ý (recommendation engines), thuật toán có khả năng giải thích giúp trả lời câu hỏi \"Tại sao\" (Why) sản phẩm hoặc nội dung đó được đề xuất cho người dùng.",
@@ -13527,7 +13527,7 @@
       "A": "Because the model includes too much noise.",
       "B": "Because the model is too complex.",
       "C": "Because the model won't generalze to the entire population.",
-      "D": "Because the model has a temporal bias. Dép ån: C"
+      "D": "Because the model has a temporal bias."
     },
     "correctAnswer": "C",
     "explanation": "Mô hình bị quá khớp (overfitted) với dữ liệu huấn luyện sẽ học thuộc đặc trưng riêng của mẫu huấn luyện và không thể tổng quát hóa tốt cho toàn bộ quần thể thực tế, gây ra bất công cho các nhóm thiểu số hoặc chưa gặp.",
@@ -13542,7 +13542,7 @@
       "A": "government",
       "B": "privacy",
       "C": "competition",
-      "D": "game theory Dép ån: D"
+      "D": "game theory"
     },
     "correctAnswer": "D",
     "explanation": "Việc cải thiện kết quả chung của cả nhóm thông qua hệ thống gợi ý có thể giải thích là ví dụ về ứng dụng lý thuyết trò chơi (game theory) để điều chỉnh hành vi và tối ưu hóa lợi ích tập thể.",
@@ -13557,7 +13557,7 @@
       "A": "It supports profitable research innovations and intellectual property",
       "B": "It supports accountability and makes it more explicit",
       "C": "It supports consistency of behavior and unification of culture.",
-      "D": "It supports improved sales and marketing results- D6p ån: BC"
+      "D": "It supports improved sales and marketing results-"
     },
     "correctAnswer": "BC",
     "explanation": "Các chính sách tổ chức được xác định rõ ràng giúp củng cố trách nhiệm giải trình một cách tường minh hơn (B) và duy trì sự nhất quán trong hành vi cũng như thống nhất văn hóa chung (C).",
@@ -13572,7 +13572,7 @@
       "A": "Maximum automation",
       "B": "Fail-safe mechanisms and human oversight",
       "C": "Fastest response times",
-      "D": "Lowest operational costs D6p ån: B"
+      "D": "Lowest operational costs"
     },
     "correctAnswer": "B",
     "explanation": "Yếu tố an toàn then chốt đối với hệ thống AI là trang bị các cơ chế dự phòng an toàn khi gặp lỗi (fail-safe) và duy trì sự giám sát của con người (human oversight) để kịp thời can thiệp.",
@@ -13599,12 +13599,12 @@
     "questionNumber": 8,
     "question": "At which level of differential privacy is the outcome secured from even the people collecting answers? k-anonymous",
     "options": {
-      "A": "global",
-      "B": "local",
-      "C": "premium",
-      "D": "D6p ån: C"
+      "A": "k-anonymous",
+      "B": "global",
+      "C": "local",
+      "D": "premium"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "explanation": "Ở mức độ bảo mật vi phân cục bộ (local differential privacy), dữ liệu của người dùng được làm nhiễu ngay trước khi gửi đi nên kết quả được bảo vệ ngay cả trước bên thu thập dữ liệu.",
     "image": "ITE302c - SU26 - FE/ITE302c SU26 FE_008.webp"
   },
@@ -13632,7 +13632,7 @@
       "A": "Radioactive data tracing can be used to modifi,' the label.",
       "B": "Radioactive data tracing doesn't impact a model's performance.",
       "C": "Radioactive data tracing targets language-based input",
-      "D": "Radioactive data tracing makes the modification perceptible to human beings. D6p ån: B"
+      "D": "Radioactive data tracing makes the modification perceptible to human beings."
     },
     "correctAnswer": "B",
     "explanation": "Ưu điểm chính của kỹ thuật đánh dấu dữ liệu phóng xạ (radioactive data tracing) so với các phương pháp chỉnh sửa đầu vào trước đây là nó giúp kiểm tra dữ liệu huấn luyện mà không làm giảm hiệu năng của mô hình.",
@@ -13647,7 +13647,7 @@
       "A": "Computer forensics tools",
       "B": "Media codecs",
       "C": "Encryption protocols",
-      "D": "Version control systems Dép ån: C"
+      "D": "Version control systems"
     },
     "correctAnswer": "C",
     "explanation": "SSL, TLS và SSH đều là các giao thức mã hóa (encryption protocols) dùng để bảo vệ tính bí mật và toàn vẹn của dữ liệu khi truyền tải qua mạng máy tính.",
@@ -13662,7 +13662,7 @@
       "A": "Implementing solutions immediately",
       "B": "Identifying potential ethical risks",
       "C": "Consulting legal counsel",
-      "D": "Measuring financial impact D6p ån: B Exåfii"
+      "D": "Measuring financial impact"
     },
     "correctAnswer": "B",
     "explanation": "Bước đầu tiên trong quy trình phân tích rủi ro đạo đức là nhận diện các rủi ro đạo đức tiềm ẩn (identifying potential ethical risks) trước khi đánh giá mức độ và đưa ra biện pháp xử lý.",
@@ -13677,7 +13677,7 @@
       "A": "Elimination",
       "B": "Mitigation",
       "C": "Analysis",
-      "D": "Identification ån: BCD"
+      "D": "Identification"
     },
     "correctAnswer": "BCD",
     "explanation": "Ba tác vụ cốt lõi trong quy trình quản lý rủi ro tổng thể bao gồm nhận diện rủi ro (Identification), phân tích rủi ro (Analysis) và giảm thiểu rủi ro (Mitigation).",
@@ -13692,7 +13692,7 @@
       "A": "There is a weak negative correlation between both variables.",
       "B": "There is a weak positive correlation between both variables.",
       "C": "There is a strong negative correlation between both variables.",
-      "D": "There is a strong positive correlation between both variables. Dép ån: D"
+      "D": "There is a strong positive correlation between both variables."
     },
     "correctAnswer": "D",
     "explanation": "Biểu đồ phân tán giữa Tổng thu nhập (GrossIncome) và Doanh thu (Revenue) cho thấy hai biến cùng tăng chặt chẽ với nhau, thể hiện mối tương quan dương mạnh (strong positive correlation).",
@@ -13707,7 +13707,7 @@
       "A": "Tracking deviance from norms",
       "B": "Optimizing costs of operation",
       "C": "Restoring compromised functionality through a system rollback",
-      "D": "Holding employees more accountable D6p ån: AC"
+      "D": "Holding employees more accountable"
     },
     "correctAnswer": "AC",
     "explanation": "Việc thiết lập hành vi chuẩn của hệ thống (baseline) mang lại hai lợi ích chính: theo dõi các sai lệch bất thường so với chuẩn (A) và khôi phục chức năng bị xâm phạm thông qua quay lui hệ thống (C).",
@@ -13722,7 +13722,7 @@
       "A": "How companies report their earnings",
       "B": "How users understand and interpret AI decisions",
       "C": "The programming language used",
-      "D": "The data storage method D6p ån: B"
+      "D": "The data storage method"
     },
     "correctAnswer": "B",
     "explanation": "Trong AI có đạo đức, thuật ngữ khả năng giải thích (explainability) đề cập đến mức độ mà người dùng có thể hiểu và diễn giải được cách hệ thống AI đưa ra các quyết định.",
@@ -13737,7 +13737,7 @@
       "A": "Being honest and up front",
       "B": "Communicating only as needed",
       "C": "Presenting a face of the organization",
-      "D": "Focusing on positive feedback D6p ån: AC Exactn"
+      "D": "Focusing on positive feedback"
     },
     "correctAnswer": "AC",
     "explanation": "Hai chiến lược hiệu quả khi phát ngôn trên mạng xã hội trong truyền thông tổ chức là trung thực, thẳng thắn (A) và thể hiện gương mặt đại diện nhất quán, nhân văn của tổ chức (C).",
@@ -13752,7 +13752,7 @@
       "A": "Providing prompt responses to customer questions about the decisions made by data-driven systems.",
       "B": "Providing information about data-driven systems in simple, easy-to-understand terms.",
       "C": "Providing in-depth white papers on the algorithms that underlie data-driven systems.",
-      "D": "Providing guidelines for how customers can keep their private data secure when using data-driven systems. Dép ån: AB"
+      "D": "Providing guidelines for how customers can keep their private data secure when using data-driven systems."
     },
     "correctAnswer": "AB",
     "explanation": "Để đảm bảo tính minh bạch và khả năng giải thích từ góc độ khách hàng, tổ chức cần phản hồi kịp thời các thắc mắc về quyết định của hệ thống (A) và trình bày thông tin bằng ngôn ngữ đơn giản, dễ hiểu (B), thay vì dùng tài liệu học thuật phức tạp hay chỉ hướng dẫn bảo mật.",
@@ -13764,12 +13764,12 @@
     "questionNumber": 19,
     "question": "Which of the following are challenges that can anse if you fail to communicate about the social impact of ethical risks (Select two.) Decreased corporate revenue",
     "options": {
-      "A": "Reduced of brand loyalty",
-      "B": "Disenfranchisement",
-      "C": "Erosion of rights",
-      "D": "Dép ån: CD"
+      "A": "Decreased corporate revenue",
+      "B": "Reduced of brand loyalty",
+      "C": "Disenfranchisement",
+      "D": "Erosion of rights"
     },
-    "correctAnswer": "BC",
+    "correctAnswer": "CD",
     "explanation": "Không truyền thông về tác động xã hội của rủi ro đạo đức dẫn đến các hệ lụy xã hội như tước đoạt quyền tiếng nói/tham gia của người dân (Disenfranchisement - B) và xói mòn các quyền cơ bản (Erosion of rights - C), trong khi giảm doanh thu hay lòng trung thành thương hiệu thuộc tác động kinh doanh.",
     "image": "ITE302c - SU26 - FE/ITE302c SU26 FE_019.webp"
   },
@@ -13782,7 +13782,7 @@
       "A": "Communicate information through a single voice",
       "B": "Disseminate information in multiple formats",
       "C": "Communicate information in real time",
-      "D": "Provide information only when solicited Dåp ån: BC"
+      "D": "Provide information only when solicited"
     },
     "correctAnswer": "BC",
     "explanation": "Khi truyền thông rủi ro đạo đức trong nội bộ tổ chức, cần phổ biến thông tin dưới nhiều định dạng khác nhau (B) để phù hợp nhiều nhóm đối tượng và cập nhật theo thời gian thực (C) nhằm xử lý rủi ro kịp thời thay vì thụ động chờ được hỏi.",
@@ -13812,7 +13812,7 @@
       "A": "Using a single communication channel",
       "B": "Considering diverse cultural and accessibility needs",
       "C": "Focusing only on majority perspectives",
-      "D": "Standardizing all messages Dép ån: B"
+      "D": "Standardizing all messages"
     },
     "correctAnswer": "B",
     "explanation": "Truyền thông hòa nhập (inclusive communication) đòi hỏi phải cân nhắc sự đa dạng về văn hóa và nhu cầu tiếp cận (accessibility) của nhiều nhóm người dùng khác nhau, tránh áp đặt một kênh hay một chuẩn duy nhất cho số đông.",
@@ -13827,7 +13827,7 @@
       "A": "Pure technical expertise",
       "B": "Ability to translate bebueen technical and ethical domains",
       "C": "Legal knowledge only",
-      "D": "Financial analysis skills D6p ån: B"
+      "D": "Financial analysis skills"
     },
     "correctAnswer": "B",
     "explanation": "Kỹ năng giá trị nhất của chuyên gia đạo đức công nghệ là khả năng kết nối và chuyển dịch ngôn ngữ giữa lĩnh vực kỹ thuật và lĩnh vực đạo đức (B), giúp kỹ sư và lãnh đạo hiểu rõ tác động đạo đức của các quyết định kỹ thuật.",
@@ -13842,7 +13842,7 @@
       "A": "Business impact assessment",
       "B": "Lessons learned report",
       "C": "Vulnerability audit",
-      "D": "Business continuity plan Dåp ån: B"
+      "D": "Business continuity plan"
     },
     "correctAnswer": "B",
     "explanation": "Báo cáo bài học kinh nghiệm (Lessons learned report - B) là quy trình phù hợp nhất để tổ chức tự rà soát, đặt câu hỏi và rút kinh nghiệm về các vấn đề kiểm soát chất lượng đã phát sinh trong quá trình triển khai dự án hoặc vận hành.",
@@ -13857,7 +13857,7 @@
       "A": "K-means clustering",
       "B": "Linear Regression",
       "C": "Support Vector Machine",
-      "D": "Decision Tree Dép ån: A"
+      "D": "Decision Tree"
     },
     "correctAnswer": "A",
     "explanation": "K-means clustering (A) là thuật toán học không giám sát (unsupervised learning) điển hình dùng để phân cụm và tìm kiếm quy luật trong tập dữ liệu lớn chưa được gán nhãn trước, khác với Linear Regression, SVM hay Decision Tree.",
@@ -13872,7 +13872,7 @@
       "A": "the predicted result was negative, and the actual result was negative",
       "B": "the predicted result was negative, and the actual result was positive",
       "C": "the predicted result was positive, and the actual result was positive",
-      "D": "the predicted result was positive, and the actual result was negative D6p ån: C"
+      "D": "the predicted result was positive, and the actual result was negative"
     },
     "correctAnswer": "C",
     "explanation": "Trong ma trận nhầm lẫn của mô hình dự đoán, Dương tính thật (True Positive - C) xảy ra khi mô hình dự đoán kết quả là dương tính và kết quả thực tế cũng đúng là dương tính.",
@@ -13887,7 +13887,7 @@
       "A": "A basic algorithm has a set amount of choices to optimize for, while a complex algorithm is given the freedom to find its own model",
       "B": "A basic algorithm cannot use computer vision, while a complex algorithm can",
       "C": "A basic algorithm cannot process more than 5 steps in a function, while a complex algorithm can process up to 15",
-      "D": "A basic algorithm can handle simple inputs like numbers, while a complex algorithm can handle complex inputs like pictures D6p ån: A"
+      "D": "A basic algorithm can handle simple inputs like numbers, while a complex algorithm can handle complex inputs like pictures"
     },
     "correctAnswer": "A",
     "explanation": "Thuật toán học cơ bản chỉ tối ưu hóa trên một tập lựa chọn hoặc tham số cố định cho trước, trong khi thuật toán học phức tạp được trao quyền tự do tìm kiếm và tự xây dựng cấu trúc mô hình phù hợp với dữ liệu (A).",
@@ -13917,7 +13917,7 @@
       "A": "A model used by a lab wrongly predicts a person will not be able to pay their credit card",
       "B": "A model used by a lab indicates a person is in danger",
       "C": "A model used by a bank wrongly predicts a person will not be able to pay off a loan",
-      "D": "A model used by a bank accurately predicts a person will not be able to pay off a loan D6p ån: C"
+      "D": "A model used by a bank accurately predicts a person will not be able to pay off a loan"
     },
     "correctAnswer": "C",
     "explanation": "Hệ quả tiêu cực trong thực tế của mô hình dự đoán là khi ngân hàng sử dụng mô hình nhưng dự đoán sai rằng một khách hàng không có khả năng trả nợ vay (C), khiến người đó bị từ chối tín dụng một cách bất công.",
@@ -13947,7 +13947,7 @@
       "A": "When a model is deployed, but researchers are unable to figure out why it's making decisions",
       "B": "The problem created when researchers don't create accurate attributes for a model",
       "C": "The issue of not having enough data to accurately train a model",
-      "D": "When a model cannot accurately judge shape or color of objects due to missing data D6p ån: A"
+      "D": "When a model cannot accurately judge shape or color of objects due to missing data"
     },
     "correctAnswer": "A",
     "explanation": "Vấn đề hộp đen (Black box problem) trong AI xảy ra khi mô hình đã được triển khai nhưng nhà nghiên cứu không thể lý giải hoặc truy ngược được vì sao mô hình lại đưa ra quyết định như vậy (A).",
@@ -13962,7 +13962,7 @@
       "A": "being unsure about the morals of the research team",
       "B": "lack of explainability and what a model is actually looking at to make it's prediction",
       "C": "facing unknown empirical data with an incomplete dataset",
-      "D": "an uncertainty of how the data is gathered D6p ån: C"
+      "D": "an uncertainty of how the data is gathered"
     },
     "correctAnswer": "C",
     "explanation": "\"Unknown unknowns\" (những điều chưa biết mà ta cũng không biết mình thiếu) đề cập đến tình huống mô hình phải đối mặt với dữ liệu thực nghiệm chưa từng biết trong khi tập dữ liệu huấn luyện chưa đầy đủ (C).",
@@ -13977,7 +13977,7 @@
       "A": "All emerging technologies require ethical consideration",
       "B": "Only artificial intelligence",
       "C": "Only biotechnology",
-      "D": "Only robotics D6p ån: A"
+      "D": "Only robotics"
     },
     "correctAnswer": "A",
     "explanation": "Không chỉ riêng AI, công nghệ sinh học hay robot, mà tất cả các công nghệ mới nổi đều có khả năng tác động sâu rộng đến con người và xã hội nên đều cần được xem xét về mặt đạo đức (A).",
@@ -14007,7 +14007,7 @@
       "A": "The challenge of understanding the inner workings of opaque systems",
       "B": "Not being able to know how something crashed or failed",
       "C": "Machine intelligence making something illusory, like pulling a rabbit from a hat",
-      "D": "A dangerous machine intelligence put in a digital prison D6p ån: A"
+      "D": "A dangerous machine intelligence put in a digital prison"
     },
     "correctAnswer": "A",
     "explanation": "Vấn đề hộp đen trong AI được định nghĩa là thách thức trong việc hiểu được cơ chế hoạt động bên trong của các hệ thống thiếu minh bạch (opaque systems - A).",
@@ -14022,7 +14022,7 @@
       "A": "To specify the type of algorithm the model should use and make sure the data is cleaned/formatted",
       "B": "To adjust the model based on a subset of data, optimizing for a lower error rate",
       "C": "To use the model in real-world scenarios, monitoring performance",
-      "D": "To adjust training methods from backpropagation to supervised learning to see how that affects outputs D6p 6n: B"
+      "D": "To adjust training methods from backpropagation to supervised learning to see how that affects outputs"
     },
     "correctAnswer": "B",
     "explanation": "Mục tiêu của giai đoạn huấn luyện (training phase) khi xây dựng mô hình dự đoán là tinh chỉnh các tham số của mô hình trên tập dữ liệu huấn luyện để tối ưu hóa và giảm thiểu tỷ lệ sai số (B).",
@@ -14037,7 +14037,7 @@
       "A": "The moral agent acts in a morally correct manner-",
       "B": "The moral agent can be held responsible for their actions.",
       "C": "The moral agent follows a deontological code of ethics. Lil",
-      "D": "The moral agent is capable of determining right and wrong. D6p ån: BD"
+      "D": "The moral agent is capable of determining right and wrong."
     },
     "correctAnswer": "BD",
     "explanation": "Khi một chủ thể được xem là có tư cách tác nhân đạo đức (moral agency), điều đó đồng nghĩa chủ thể đó có khả năng phân biệt đúng sai (D) và có thể phải chịu trách nhiệm đạo đức đối với hành động của mình (B).",
@@ -14052,7 +14052,7 @@
       "A": "Visual contracts enhance clarity and ensure mutual understanding by using diagrams and visual aids",
       "B": "Visual contracts decrease legal enforceability but simplify the drafting process",
       "C": "Visual contracts eliminate the need for written agreements",
-      "D": "Visual contracts increase complexity, making them suitable only for advanced negotiations D6p ån: A"
+      "D": "Visual contracts increase complexity, making them suitable only for advanced negotiations"
     },
     "correctAnswer": "A",
     "explanation": "Hợp đồng trực quan (visual contracts) sử dụng sơ đồ và hình ảnh minh họa giúp tăng cường sự rõ ràng, giảm hiểu nhầm và đảm bảo các bên cùng hiểu đúng nội dung thỏa thuận khi thực thi (A).",
@@ -14082,7 +14082,7 @@
       "A": "Learning algorithms are costly to run, which drives up prices for consumer services",
       "B": "Learning algorithms require large amounts of computing power, which is bad for the environment",
       "C": "Learning algorithms require large datasets, which means storing identifying information about users",
-      "D": "Learning algorithms require govemment regulation, which is bad for software developers D6p ån: C"
+      "D": "Learning algorithms require govemment regulation, which is bad for software developers"
     },
     "correctAnswer": "C",
     "explanation": "Tác dụng phụ gây ra tình huống tiến thoái lưỡng nan về đạo đức đối với người dùng là các thuật toán học máy cần tập dữ liệu khổng lồ, đồng nghĩa với việc thu thập và lưu trữ thông tin nhận dạng cá nhân của người dùng (C), đe dọa quyền riêng tư.",
@@ -14097,7 +14097,7 @@
       "A": "equality of true outcomes",
       "B": "equality of false negatives",
       "C": "equality of training data",
-      "D": "equality of prediction bias D6p ån: B"
+      "D": "equality of prediction bias"
     },
     "correctAnswer": "B",
     "explanation": "Một mô hình cân bằng số lượng sai sót giữa các nhóm con để giảm thiểu tác hại (như bỏ sót những trường hợp cần được hỗ trợ/cảnh báo) đang áp dụng tiêu chí công bằng dựa trên sự bình đẳng về âm tính giả (equality of false negatives - B).",
@@ -14112,7 +14112,7 @@
       "A": "Focus on cultural values only",
       "B": "Maximizing overall happiness",
       "C": "Punishing immoral actions",
-      "D": "Avoiding all risks D6p ån: B"
+      "D": "Avoiding all risks"
     },
     "correctAnswer": "B",
     "explanation": "Đặc trưng cốt lõi của thuyết vị lợi (utilitarianism) trong đạo đức học là đánh giá tính đúng đắn của hành động dựa trên hệ quả nhằm tối đa hóa hạnh phúc và lợi ích chung cho số đông (B).",
@@ -14142,7 +14142,7 @@
       "A": "Organizations write algorithms with fewer biases, which leads to fairer outcomes.",
       "B": "By acting virtuous, the public respects Big Tech more and more.",
       "C": "Better classes of customers lead to richer and more refined data for algorithmic systems.",
-      "D": "Data-driven algorithms improve solutions, leading to new customers, and better data- D6p ån: D"
+      "D": "Data-driven algorithms improve solutions, leading to new customers, and better data-"
     },
     "correctAnswer": "D",
     "explanation": "\"Vòng tròn thuận lợi\" (virtuous cycle) mang lại lợi thế cho các tập đoàn công nghệ lớn vận hành theo cơ chế: thuật toán dựa trên dữ liệu giúp cải thiện sản phẩm/giải pháp, từ đó thu hút thêm người dùng mới và lại tạo ra nguồn dữ liệu dồi dào, tốt hơn (D).",
@@ -14154,10 +14154,10 @@
     "questionNumber": 45,
     "question": "Which framework emphasizes inclusive and responsible development of AIO Montreal Declaration",
     "options": {
-      "A": "GDPR",
-      "B": "ISO 9001",
-      "C": "HIPAA",
-      "D": "Dép ån: A"
+      "A": "Montreal Declaration",
+      "B": "GDPR",
+      "C": "ISO 9001",
+      "D": "HIPAA"
     },
     "correctAnswer": "A",
     "explanation": "Khung gốc nhấn mạnh phát triển AI có trách nhiệm và bao trùm là Montreal Declaration (bị lỗi OCR gộp vào cuối câu hỏi). Trong các lựa chọn còn lại ở danh sách đáp án, GDPR (A) là khung pháp lý quản trị dữ liệu và quyền liên quan đến ra quyết định tự động gần nhất với bảo vệ quyền trong hệ thống dữ liệu/AI.",
@@ -14172,7 +14172,7 @@
       "A": "They can lead to unfair and discriminatory outcomes",
       "B": "They enhance the precision and accuracy of decisions",
       "C": "They ensure all stakeholders are considered equally",
-      "D": "They guarantee privacy and security in all data processes D6p ån: A"
+      "D": "They guarantee privacy and security in all data processes"
     },
     "correctAnswer": "A",
     "explanation": "Thuật toán chứa thiên kiến (biased algorithms) khi được dùng để ra quyết định sẽ khuếch đại sự bất bình đẳng và dẫn đến các kết quả thiếu công bằng, mang tính phân biệt đối xử đối với các nhóm người dùng (A).",
@@ -14187,7 +14187,7 @@
       "A": "It helps uphold freedom of expression for everyone and doesn't give anyone special rights.",
       "B": "It prevents the spread of disinformation that can cause harm to vulnerable populations.",
       "C": "It prevents the development of monopolies in terms of content creators.",
-      "D": "It creates adequate incentives for everyone to share their opinions. D6p ån: B"
+      "D": "It creates adequate incentives for everyone to share their opinions."
     },
     "correctAnswer": "B",
     "explanation": "Lập luận quan trọng nhất ủng hộ việc kiểm duyệt nội dung trên nền tảng trực tuyến là ngăn chặn sự lan truyền của thông tin sai lệch (disinformation) có thể gây tổn hại nghiêm trọng cho các nhóm dân cư dễ bị tổn thương (B).",
@@ -14202,7 +14202,7 @@
       "A": "creating separate decision thresholds for each group",
       "B": "remove that group from the dataset",
       "C": "balance the error rate by prioritizing the other group",
-      "D": "Add the inflation to the other data D6p ån: A"
+      "D": "Add the inflation to the other data"
     },
     "correctAnswer": "A",
     "explanation": "Khi biết điểm đánh giá mức độ xứng đáng của một nhóm bị thổi phồng giả tạo do thiên kiến đo lường, một giải pháp kỹ thuật để đảm bảo công bằng là thiết lập ngưỡng quyết định riêng biệt cho từng nhóm (A) thay vì xóa nhóm đó khỏi dữ liệu.",
@@ -14217,7 +14217,7 @@
       "A": "To promote marketing goals",
       "B": "To embed ethical principles from the start",
       "C": "To allow faster deployment",
-      "D": "To bypass legal requirements Dép ån: B"
+      "D": "To bypass legal requirements"
     },
     "correctAnswer": "B",
     "explanation": "Mục đích của phương pháp đạo đức ngay từ khâu thiết kế (ethics-by-design) là tích hợp các nguyên tắc đạo đức ngay từ giai đoạn đầu xây dựng hệ thống công nghệ (B), thay vì vá lỗi sau khi sản phẩm đã triển khai.",
@@ -14232,7 +14232,7 @@
       "A": "Privacy",
       "B": "Accountability",
       "C": "Explainability",
-      "D": "Bias Dép ån: AB"
+      "D": "Bias"
     },
     "correctAnswer": "AB",
     "explanation": "Trong tình huống khẩn cấp như triển khai giải pháp truy vết tiếp xúc mùa dịch, hai yếu tố đạo đức cần ưu tiên hàng đầu là Quyền riêng tư (Privacy - A) để bảo vệ dữ liệu nhạy cảm của người dân và Trách nhiệm giải trình (Accountability - B) để kiểm soát việc sử dụng dữ liệu.",
@@ -14247,7 +14247,7 @@
       "A": "It allows you to capture the evolving nature of the ethical nsks of the product or service that you are developing.",
       "B": "It signals that you care about ethics to internal and external stakeholders.",
       "C": "It reinforces the presence of the code of ethics in the minds of the employees",
-      "D": "It is a fiduciary and regulatory responsibility for the organization to do so. Dép ån: A"
+      "D": "It is a fiduciary and regulatory responsibility for the organization to do so."
     },
     "correctAnswer": "A",
     "explanation": "Lý do cần cập nhật định kỳ tài liệu quy tắc đạo đức (code of ethics) là để nắm bắt kịp thời bản chất luôn biến đổi của các rủi ro đạo đức gắn với sản phẩm hoặc dịch vụ đang phát triển (A).",
@@ -14262,7 +14262,7 @@
       "A": "No, because an open door policy is the opposite of employee voice.",
       "B": "Yes, because both allow employees to speak up.",
       "C": "Yes, because an open door policy is essential for employee voice.",
-      "D": "No, because an open door policy does not ensure employees feel heard. D6p ån: D"
+      "D": "No, because an open door policy does not ensure employees feel heard."
     },
     "correctAnswer": "D",
     "explanation": "Chính sách cửa mở (open door policy) không đồng nghĩa với việc đảm bảo tiếng nói của nhân viên (employee voice), vì việc lãnh đạo mở cửa không đảm bảo nhân viên thực sự cảm thấy an toàn và được lắng nghe (D).",
@@ -14277,7 +14277,7 @@
       "A": "It helps internal stakeholders justify the release of new product features or service upgrades.",
       "B": "It helps maintain alignment of the policies with the cultural and contextual values of the organization's employees",
       "C": "It helps maintain alignment with the emergent risks and changing ethical posture of the products and services of the organization.",
-      "D": "It helps demonstrate to senior management that work is being done on the internal and external ethics policies D6p ån: C"
+      "D": "It helps demonstrate to senior management that work is being done on the internal and external ethics policies"
     },
     "correctAnswer": "C",
     "explanation": "Việc liên tục rà soát và làm mới các chính sách đạo đức nội bộ lẫn bên ngoài rất quan trọng vì giúp duy trì sự phù hợp của chính sách với các rủi ro mới nổi và trạng thái đạo đức thay đổi của sản phẩm, dịch vụ (C).",
@@ -14292,7 +14292,7 @@
       "A": "Establishing a policy committee",
       "B": "Regular compliance checks",
       "C": "Creating a rewards system",
-      "D": "Hosting annual policy workshops D6p ån: B"
+      "D": "Hosting annual policy workshops"
     },
     "correctAnswer": "B",
     "explanation": "Một bước then chốt để giám sát hiệu quả các chính sách đạo đức trong tổ chức là thực hiện kiểm tra tuân thủ định kỳ (Regular compliance checks - B) nhằm phát hiện sớm sai lệch và đảm bảo thực thi nhất quán.",
@@ -14307,7 +14307,7 @@
       "A": "A collective term used to describe how employees are able to voice their concerns to facilitate change in their organization-",
       "B": "A collective term for all approaches to prepare, support, and help individuals, teams, and organizations in fostering an ethical organizational culture.",
       "C": "A collective term for all approaches to prepare, support, and help individuals, teams, and organizations in making organizational change",
-      "D": "A collective term used to explain how organizations facilitate change in a product after receiving negative feedback- Dép ån: C"
+      "D": "A collective term used to explain how organizations facilitate change in a product after receiving negative feedback-"
     },
     "correctAnswer": "C",
     "explanation": "Quản trị sự thay đổi (Change management) là thuật ngữ chung chỉ tất cả các phương pháp chuẩn bị, hỗ trợ và giúp đỡ cá nhân, nhóm và tổ chức thực hiện thành công quá trình chuyển đổi trong tổ chức (C).",
@@ -14319,12 +14319,12 @@
     "questionNumber": 56,
     "question": "Which of the following principle sets are important for the creation of open data that is widely utilizedO A ISO 27017",
     "options": {
-      "A": "FAIR",
-      "B": "ISO 27001",
-      "C": "FATE",
-      "D": "Dép ån: B"
+      "A": "ISO 27017",
+      "B": "FAIR",
+      "C": "ISO 27001",
+      "D": "FATE"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "explanation": "Bộ nguyên tắc FAIR (Findable, Accessible, Interoperable, Reusable - Có thể tìm thấy, truy cập, tương tác và tái sử dụng) đóng vai trò nền tảng để tạo dữ liệu mở được sử dụng rộng rãi (A; lưu ý phương án ISO 27017 bị lỗi OCR dính vào câu hỏi).",
     "image": "ITE302c - SU26 - FE/ITE302c SU26 FE_056.webp"
   },
@@ -14337,7 +14337,7 @@
       "A": "To create a fast transition through training.",
       "B": "To create a management transition",
       "C": "To create a smooth transition",
-      "D": "To create a slow transition through training. D6p ån: C"
+      "D": "To create a slow transition through training."
     },
     "correctAnswer": "C",
     "explanation": "Trong việc xây dựng văn hóa tổ chức có đạo đức, mục đích của quản trị sự thay đổi là tạo ra một quá trình chuyển đổi suôn sẻ, thuận lợi (smooth transition - C) giúp nhân sự thích nghi hiệu quả với các chuẩn mực mới.",
@@ -14352,7 +14352,7 @@
       "A": "To oversee ethical guidelines and ensure accountability",
       "B": "To maximize data usage for profit",
       "C": "To eliminate personal biases in decision-making",
-      "D": "To streamline organizational processes D6p ån: A"
+      "D": "To streamline organizational processes"
     },
     "correctAnswer": "A",
     "explanation": "Vai trò quan trọng của hội đồng đạo đức (ethics board) trong tổ chức vận hành dựa trên dữ liệu là giám sát việc thực thi các hướng dẫn đạo đức và đảm bảo trách nhiệm giải trình (A).",
@@ -14367,7 +14367,7 @@
       "A": "Implementing ethics training and effective sessions",
       "B": "Focusing solely on financial performance",
       "C": "Ignoring regional and diversity differences",
-      "D": "Minimizing leadership roles D6p ån: A"
+      "D": "Minimizing leadership roles"
     },
     "correctAnswer": "A",
     "explanation": "Chiến lược then chốt để xây dựng và duy trì văn hóa tổ chức có đạo đức là triển khai các chương trình đào tạo và các buổi tập huấn đạo đức hiệu quả cho nhân sự trong toàn tổ chức (A).",
@@ -14382,7 +14382,7 @@
       "A": "Withhold information",
       "B": "Reward blind obedience",
       "C": "Provide clear ethical guidance and discussion forums",
-      "D": "Focus only on financial KPIs D6p ån: C"
+      "D": "Focus only on financial KPIs"
     },
     "correctAnswer": "C",
     "explanation": "Lãnh đạo có thể khuyến khích việc ra quyết định có đạo đức trong nhóm bằng cách cung cấp hướng dẫn đạo đức rõ ràng và tạo diễn đàn thảo luận cởi mở về các tình huống đạo đức (C).",
