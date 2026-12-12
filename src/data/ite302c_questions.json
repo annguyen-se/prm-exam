@@ -2485,7 +2485,7 @@
       "D": "Environmental ethics"
     },
     "correctAnswer": "A",
-    "explanation": "Hệ thống AI đề xuất phác đồ điều trị y tế thuộc lĩnh vực đạo đức sinh học (Bioethics); trong file gốc đáp án D là Bioethics bị lỗi OCR thành chuỗi ký tự watermark.",
+    "explanation": "Hệ thống AI đề xuất phác đồ điều trị y tế thuộc lĩnh vực đạo đức sinh học (Bioethics).",
     "image": "ITE302c - FA25 - FE - RE/ITE302c FA25 FE RE_46.webp"
   },
   {
@@ -3863,7 +3863,7 @@
       "D": "To test whether an AI system is availability."
     },
     "correctAnswer": "A",
-    "explanation": "Phép thử Turing kiểm tra khả năng AI bắt chước hành vi giống con người đến mức đánh lừa được người đối thoại; lưu ý lỗi OCR đã gộp đáp án gốc A vào đề bài nên A trong danh sách tương ứng phương án B gốc.",
+    "explanation": "Phép thử Turing kiểm tra khả năng AI bắt chước hành vi giống con người đến mức đánh lừa được người đối thoại.",
     "image": "ITE302c - SP24 - FE - RE/ITE302c SP24 FE RE_018.webp"
   },
   {
@@ -4328,7 +4328,7 @@
       "D": "Inalienable rights are derived from tradition."
     },
     "correctAnswer": "BC",
-    "explanation": "Quyền con người bất khả xâm phạm (inalienable) nghĩa là vốn có ở mọi con người (A) và không thể bị tước đoạt trừ những trường hợp cực kỳ đặc biệt theo luật định (B); đề yêu cầu chọn 2 dù selectCount ghi nhầm là 1.",
+    "explanation": "Quyền con người bất khả xâm phạm (inalienable) nghĩa là vốn có ở mọi con người (B) và không thể bị tước đoạt trừ những trường hợp cực kỳ đặc biệt theo luật định (C).",
     "image": "ITE302c - SP24 - FE - RE/ITE302c SP24 FE RE_049.webp"
   },
   {
@@ -4785,7 +4785,7 @@
     "id": "ite302c___sp24___fe_020",
     "exam": "ITE302c - SP24 - FE",
     "questionNumber": 20,
-    "question": "Which of the following, by itself, qualifies as personally identifiable information (P\")? (Choose 1 answer)",
+    "question": "Which of the following, by itself, qualifies as personally identifiable information (PII)? (Choose 1 answer)",
     "options": {
       "A": "System events added to a log",
       "B": "A user's home address",
@@ -5647,7 +5647,7 @@
       "D": "It's concise"
     },
     "correctAnswer": "BD",
-    "explanation": "Hai phẩm chất quan trọng của thông cáo báo chí hiện đại là phải ở định dạng số để dễ chia sẻ đa nền tảng (A) và có nội dung súc tích, ngắn gọn (D).",
+    "explanation": "Hai phẩm chất quan trọng của thông cáo báo chí là mang tính một chiều, không tương tác trực tiếp (B: non-interactive) và có nội dung súc tích, ngắn gọn (D: concise).",
     "image": "ITE302c - SP25 - FE - RE/ITE302c SP25 FE RE_017.webp"
   },
   {
@@ -6074,7 +6074,7 @@
     "id": "ite302c___sp25___fe___re_046",
     "exam": "ITE302c - SP25 - FE - RE",
     "questionNumber": 46,
-    "question": "What does the American Medical Association (AMA) say the 'A\" in AI should stand for?",
+    "question": "What does the American Medical Association (AMA) say the \"A\" in AI should stand for?",
     "options": {
       "A": "Amplified",
       "B": "Augmented",
@@ -6912,7 +6912,7 @@
     "id": "ite302c___sp25___fe_042",
     "exam": "ITE302c - SP25 - FE",
     "questionNumber": 42,
-    "question": "How does the Uvirtuous cycle\" that benefits Big Tech operate?",
+    "question": "How does the \"virtuous cycle\" that benefits Big Tech operate?",
     "options": {
       "A": "Organizations write algorithms with fewer biases, which leads to fairer outcomes.",
       "B": "By acting virtuous, the public respects Big Tech more and more.",
@@ -7139,13 +7139,11 @@
     "questionNumber": 57,
     "question": "How is employee voice different than open door policy?",
     "options": {
-      "A": "Open door policy follows up with people to show how changes were implemented based on their",
-      "B": "communication.",
-      "C": "Employee voice follows up with the people to show how changes were implemented based on their",
-      "D": "communication."
+      "A": "Open door policy follows up with people to show how changes were implemented based on their communication.",
+      "B": "Employee voice follows up with the people to show how changes were implemented based on their communication."
     },
-    "correctAnswer": "C",
-    "explanation": "Tiếng nói nhân viên (employee voice) khác với chính sách mở cửa (open door policy) ở chỗ nó không chỉ lắng nghe mà còn phản hồi lại cho nhân viên thấy những thay đổi cụ thể đã được triển khai dựa trên đóng góp của họ (lưu ý lỗi ngắt dòng OCR chia câu sang đáp án D).",
+    "correctAnswer": "B",
+    "explanation": "Tiếng nói nhân viên (employee voice) khác với chính sách mở cửa (open door policy) ở chỗ nó không chỉ lắng nghe mà còn phản hồi lại cho nhân viên thấy những thay đổi cụ thể đã được triển khai dựa trên đóng góp của họ.",
     "image": "ITE302c - SP25 - FE/ITE302c SP25 FE_057.webp"
   },
   {
@@ -7231,11 +7229,11 @@
     "options": {
       "A": "It certifies that a product's developers are legally accountable.",
       "B": "It minimizes the impact of any ethical issues which may emerge.",
-      "C": "It demonstrates that the system is functional as early as possible in order to satisfy senior",
-      "D": "management and investor stakeholders. It reveals any gaps in accountability or auditability."
+      "C": "It demonstrates that the system is functional as early as possible in order to satisfy senior management and investor stakeholders.",
+      "D": "It reveals any gaps in accountability or auditability."
     },
     "correctAnswer": "BD",
-    "explanation": "Hai lợi ích đạo đức của việc thử nghiệm thí điểm (pilot testing) trước khi phát hành công nghệ mới là giảm thiểu tác động của các vấn đề đạo đức có thể phát sinh (B) và phát hiện sớm các lỗ hổng về trách nhiệm giải trình hoặc khả năng kiểm toán (D, dù bị dính phần chữ dư từ phương án C do lỗi OCR).",
+    "explanation": "Hai lợi ích đạo đức của việc thử nghiệm thí điểm (pilot testing) trước khi phát hành công nghệ mới là giảm thiểu tác động của các vấn đề đạo đức có thể phát sinh (B) và phát hiện sớm các lỗ hổng về trách nhiệm giải trình hoặc khả năng kiểm toán (D).",
     "image": "ITE302c - SP26 - FE - RE/ITE302c SP26 FE RE_03.webp"
   },
   {
@@ -7475,7 +7473,7 @@
       "D": "It's concise"
     },
     "correctAnswer": "BD",
-    "explanation": "Hai đặc điểm quan trọng của một thông cáo báo chí (press release) hiện đại trong truyền thông khủng hoảng và truyền thông đại chúng là được phát hành ở định dạng kỹ thuật số (A) và có nội dung súc tích, ngắn gọn (D).",
+    "explanation": "Hai phẩm chất quan trọng của thông cáo báo chí là mang tính một chiều, không tương tác trực tiếp (B: non-interactive) và có nội dung súc tích, ngắn gọn (D: concise).",
     "image": "ITE302c - SP26 - FE - RE/ITE302c SP26 FE RE_19.webp"
   },
   {
@@ -10738,13 +10736,11 @@
     "questionNumber": 57,
     "question": "How is employee voice different than open door policy?",
     "options": {
-      "A": "Open door policy follows up with people to show how changes were implemented based on their",
-      "B": "communication.",
-      "C": "Employee voice follows up with the people to show how changes were implemented based on their",
-      "D": "communication."
+      "A": "Open door policy follows up with people to show how changes were implemented based on their communication.",
+      "B": "Employee voice follows up with the people to show how changes were implemented based on their communication."
     },
-    "correctAnswer": "C",
-    "explanation": "Tiếng nói nhân viên (employee voice) khác với chính sách mở cửa (open door policy) ở chỗ nó không chỉ lắng nghe mà còn phản hồi lại cho nhân viên thấy những thay đổi cụ thể đã được triển khai dựa trên đóng góp của họ (lưu ý lỗi ngắt dòng OCR chia câu sang đáp án D).",
+    "correctAnswer": "B",
+    "explanation": "Tiếng nói nhân viên (employee voice) khác với chính sách mở cửa (open door policy) ở chỗ nó không chỉ lắng nghe mà còn phản hồi lại cho nhân viên thấy những thay đổi cụ thể đã được triển khai dựa trên đóng góp của họ.",
     "image": "ITE302c - SU24 - FE/ITE302c SU24 FE_057.webp"
   },
   {
@@ -11711,15 +11707,15 @@
     "id": "ite302c___su25___fe_002",
     "exam": "ITE302c - SU25 - FE",
     "questionNumber": 2,
-    "question": "In reverse-engineering a double coin flip differential model, what would be the amount of truthful \"yes/n&",
+    "question": "In reverse-engineering a double coin flip differential model, what would be the amount of truthful \"yes/no\" responses in our dataset?",
     "options": {
-      "A": "responses in our dataset?",
-      "B": "75%",
-      "C": "25%",
-      "D": "c. 100%"
+      "A": "75%",
+      "B": "25%",
+      "C": "100%",
+      "D": "50%"
     },
-    "correctAnswer": "C",
-    "explanation": "Trong mô hình đáp ứng ngẫu nhiên tung hai đồng xu (double coin flip differential model), không gian mẫu gồm 4 trường hợp đồng khả năng nên mỗi tổ hợp xác suất cơ bản tương ứng tỷ lệ 25%.",
+    "correctAnswer": "A",
+    "explanation": "Trong mô hình đáp ứng ngẫu nhiên tung hai đồng xu (double coin flip differential model), không gian mẫu gồm 4 trường hợp đồng khả năng nên mỗi tổ hợp xác suất cơ bản tương ứng tỷ lệ 75%.",
     "image": "ITE302c - SU25 - FE/ITE302c SU25 FE_002.webp"
   },
   {
@@ -13451,7 +13447,7 @@
     "id": "ite302c___su26___fe___re_058",
     "exam": "ITE302c - SU26 - FE - RE",
     "questionNumber": 58,
-    "question": "Which of the following are reasons to design, develop, and deploy a code of ethics within an organizationO (Select two.)-",
+    "question": "Which of the following are reasons to design, develop, and deploy a code of ethics within an organization? (Select two.)",
     "options": {
       "A": "It compels employees to operate in an ethical and integral manner.",
       "B": "It prevents regulatory scrutiny of the organization's practices.",
